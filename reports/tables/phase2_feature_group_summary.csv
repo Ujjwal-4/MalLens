@@ -1,0 +1,10 @@
+feature_group,source_log_type,n_features
+ngram_trigram,"API call sequence (trigrams, TF-IDF fitted on train)",500
+ngram_bigram,"API call sequence (bigrams, TF-IDF fitted on train)",300
+api_frequency,API call sequence,120
+api_semantics,API call sequence + static API semantics,41
+network,Cuckoo network.dns / network.http / network.tcp/udp,26
+process,Cuckoo behavior.summary.executed_commands / process API calls,18
+sequence,API call sequence,7
+file,Cuckoo behavior.summary.files / file API calls,6
+registry,Cuckoo behavior.summary.keys / registry API calls,6

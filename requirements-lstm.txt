@@ -1,0 +1,4 @@
+# Optional stretch goal (Phase 3): sequence model on raw API calls.
+# Not required for the main project; CPU-only wheels are fine.
+-r requirements.txt
+torch>=2.3,<3

@@ -1,0 +1,63 @@
+# Phase 5 — Explainability Summary
+
+- **Explained model:** Random Forest
+- **SHAP sample size:** 180 held-out test samples
+
+## Top 10 Global Features (Mean |SHAP|)
+
+| Rank | Feature | Mean |SHAP| | Plain-English Behaviour |
+|---:|---|---:|---|
+| 1 | `api_cat_ratio__network` | 0.05703 | Share of API calls in Cuckoo-style category 'network' |
+| 2 | `proc_cmd__vssadmin` | 0.05665 | vssadmin was invoked (shadow-copy deletion signal) |
+| 3 | `api_freq__FindFirstFileW` | 0.05269 | frequency of `FindFirstFileW` API calls |
+| 4 | `api_tag_count__keylog` | 0.04657 | Number of API calls for the 'keylog' behaviour (captures keystrokes) |
+| 5 | `api_freq__FindNextFileW` | 0.04213 | frequency of `FindNextFileW` API calls |
+| 6 | `proc_cmd__bcdedit` | 0.04005 | bcdedit was invoked (boot/recovery tampering signal) |
+| 7 | `api_freq__closesocket` | 0.03945 | frequency of `closesocket` API calls |
+| 8 | `api_freq__RegCloseKey` | 0.03606 | frequency of `RegCloseKey` API calls |
+| 9 | `file_total_unique` | 0.03597 | Unique paths across created, modified and deleted files |
+| 10 | `api_freq__CryptEncrypt` | 0.03479 | frequency of `CryptEncrypt` API calls |
+
+## Per-Family Sample Explanations (Top 5 Behaviours)
+
+### benign (`mbd-ben-033b81744e0b` -> `benign`, confidence=98.60%)
+- elevated frequency of `CoInitializeEx` API calls (value=0.025, SHAP=+0.055), which indicates benign
+- elevated frequency of `RegOpenKeyExW` API calls (value=0.025, SHAP=+0.018), which indicates benign
+- high Distinct APIs divided by sequence length (value=1, SHAP=+0.016), which indicates benign
+- absence of repetition rate of consecutive/repeated API calls (value=0, SHAP=+0.015), which indicates benign
+- elevated frequency of `RegQueryValueExW` API calls (value=0.025, SHAP=+0.015), which indicates benign
+
+### ransomware (`syn-ran-0004` -> `ransomware`, confidence=100.00%)
+- high vssadmin was invoked (shadow-copy deletion signal) (value=1, SHAP=+0.076), which indicates ransomware
+- high bcdedit was invoked (boot/recovery tampering signal) (value=1, SHAP=+0.053), which indicates ransomware
+- high Unique paths across created, modified and deleted files (value=51, SHAP=+0.047), which indicates ransomware
+- elevated frequency of `CryptEncrypt` API calls (value=0.104, SHAP=+0.044), which indicates ransomware
+- elevated Share of API calls for the 'file_delete' behaviour (deletes files or shadow copies) (value=0.112, SHAP=+0.039), which indicates ransomware
+
+### trojan (`mal2019-tro-00022` -> `spyware`, confidence=31.73%)
+- elevated Distinct APIs divided by sequence length (value=0.05, SHAP=+0.015), which indicates spyware
+- high diversity (Shannon entropy) of API calls (value=3.01, SHAP=+0.013), which indicates spyware
+- elevated repetition rate of consecutive/repeated API calls (value=0.95, SHAP=+0.012), which indicates spyware
+- absence of Share of API calls in Cuckoo-style category 'network' (value=0, SHAP=+0.009), which indicates spyware
+- high total length of the API call sequence (value=180, SHAP=+0.009), which indicates spyware
+
+### backdoor (`mal2019-bac-00003` -> `worm`, confidence=39.13%)
+- elevated repetition rate of consecutive/repeated API calls (value=0.989, SHAP=+0.027), which indicates worm
+- elevated Distinct APIs divided by sequence length (value=0.0111, SHAP=+0.018), which indicates worm
+- elevated TF-IDF weight of API bigram 'LdrLoadDll -> LdrGetProcedureAddress' in the training vocabulary (value=0.41, SHAP=+0.014), which indicates worm
+- elevated diversity (Shannon entropy) of API calls (value=0.286, SHAP=+0.011), which indicates worm
+- elevated TF-IDF weight of API trigram 'LdrLoadDll -> LdrGetProcedureAddress -> LdrGetProcedureAddress' in the training vocabulary (value=0.329, SHAP=+0.009), which indicates worm
+
+### worm (`mal2019-wor-00560` -> `spyware`, confidence=36.69%)
+- elevated frequency of `NtClose` API calls (value=0.312, SHAP=+0.014), which indicates spyware
+- elevated TF-IDF weight of API trigram 'NtOpenKey -> NtQueryValueKey -> NtClose' in the training vocabulary (value=0.159, SHAP=+0.010), which indicates spyware
+- elevated Distinct APIs divided by sequence length (value=0.344, SHAP=+0.010), which indicates spyware
+- elevated repetition rate of consecutive/repeated API calls (value=0.656, SHAP=+0.009), which indicates spyware
+- high diversity (Shannon entropy) of API calls (value=2.62, SHAP=+0.008), which indicates spyware
+
+### spyware (`mal2019-spy-01101` -> `spyware`, confidence=31.33%)
+- high diversity (Shannon entropy) of API calls (value=1.57, SHAP=+0.018), which indicates spyware
+- elevated Distinct APIs divided by sequence length (value=0.0222, SHAP=+0.013), which indicates spyware
+- high total length of the API call sequence (value=180, SHAP=+0.012), which indicates spyware
+- absence of frequency of `NtOpenKey` API calls (value=0, SHAP=+0.009), which indicates spyware
+- absence of Share of API calls in Cuckoo-style category 'network' (value=0, SHAP=+0.007), which indicates spyware

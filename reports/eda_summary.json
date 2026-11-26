@@ -1,0 +1,45 @@
+{
+  "dataset_label": "Synthetic behavioural malware dataset",
+  "synthetic": false,
+  "n_samples": 2390,
+  "n_families": 6,
+  "total_api_calls": 219062,
+  "family_counts": {
+    "benign": 535,
+    "trojan": 435,
+    "worm": 398,
+    "backdoor": 371,
+    "spyware": 344,
+    "ransomware": 307
+  },
+  "duplicates": {
+    "n_samples": 2390,
+    "unique_sequences": 2350,
+    "exact_duplicate_groups": 40,
+    "exact_duplicate_extra_rows": 40,
+    "duplicate_api_bags": 40,
+    "near_duplicate_pairs": 30,
+    "near_duplicate_sequences": 60
+  },
+  "missing_metadata": {
+    "sandbox_score": 117,
+    "sample_size_bytes": 78,
+    "sandbox_duration_sec": 37
+  },
+  "figures": [
+    "01_class_distribution.png",
+    "01_duplicate_profile.png",
+    "01_ioc_coverage.png",
+    "01_missing_values.png",
+    "01_sequence_length_distribution.png",
+    "01_top_apis_per_family.png"
+  ],
+  "tables": [
+    "eda_class_distribution.csv",
+    "eda_duplicate_groups.csv",
+    "eda_ioc_coverage.csv",
+    "eda_missing_values.csv",
+    "eda_sequence_length_stats.csv",
+    "eda_top_apis_by_family.csv"
+  ]
+}

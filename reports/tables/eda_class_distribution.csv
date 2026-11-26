@@ -1,0 +1,7 @@
+family,samples,share_pct
+benign,535,22.38
+ransomware,307,12.85
+trojan,435,18.2
+backdoor,371,15.52
+worm,398,16.65
+spyware,344,14.39

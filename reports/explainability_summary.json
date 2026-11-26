@@ -1,0 +1,326 @@
+{
+  "model_name": "Random Forest",
+  "shap_samples": 180,
+  "top_10_features": [
+    {
+      "feature_name": "api_cat_ratio__network",
+      "mean_abs_shap": 0.057029,
+      "model_importance": 0.020662,
+      "plain_english": "Share of API calls in Cuckoo-style category 'network'"
+    },
+    {
+      "feature_name": "proc_cmd__vssadmin",
+      "mean_abs_shap": 0.056646,
+      "model_importance": 0.021984,
+      "plain_english": "vssadmin was invoked (shadow-copy deletion signal)"
+    },
+    {
+      "feature_name": "api_freq__FindFirstFileW",
+      "mean_abs_shap": 0.052695,
+      "model_importance": 0.016219,
+      "plain_english": "frequency of `FindFirstFileW` API calls"
+    },
+    {
+      "feature_name": "api_tag_count__keylog",
+      "mean_abs_shap": 0.046573,
+      "model_importance": 0.019766,
+      "plain_english": "Number of API calls for the 'keylog' behaviour (captures keystrokes)"
+    },
+    {
+      "feature_name": "api_freq__FindNextFileW",
+      "mean_abs_shap": 0.042126,
+      "model_importance": 0.010498,
+      "plain_english": "frequency of `FindNextFileW` API calls"
+    },
+    {
+      "feature_name": "proc_cmd__bcdedit",
+      "mean_abs_shap": 0.040047,
+      "model_importance": 0.014815,
+      "plain_english": "bcdedit was invoked (boot/recovery tampering signal)"
+    },
+    {
+      "feature_name": "api_freq__closesocket",
+      "mean_abs_shap": 0.039447,
+      "model_importance": 0.017347,
+      "plain_english": "frequency of `closesocket` API calls"
+    },
+    {
+      "feature_name": "api_freq__RegCloseKey",
+      "mean_abs_shap": 0.036057,
+      "model_importance": 0.010354,
+      "plain_english": "frequency of `RegCloseKey` API calls"
+    },
+    {
+      "feature_name": "file_total_unique",
+      "mean_abs_shap": 0.035971,
+      "model_importance": 0.016301,
+      "plain_english": "Unique paths across created, modified and deleted files"
+    },
+    {
+      "feature_name": "api_freq__CryptEncrypt",
+      "mean_abs_shap": 0.034789,
+      "model_importance": 0.012922,
+      "plain_english": "frequency of `CryptEncrypt` API calls"
+    }
+  ],
+  "family_examples": [
+    {
+      "sample_id": "mbd-ben-033b81744e0b",
+      "true_family": "benign",
+      "predicted_family": "benign",
+      "confidence": 0.986,
+      "top_behaviors": [
+        {
+          "feature": "api_freq__CoInitializeEx",
+          "feature_value": 0.025,
+          "shap_value": 0.0555,
+          "behaviour_phrase": "frequency of `CoInitializeEx` API calls",
+          "explanation": "elevated frequency of `CoInitializeEx` API calls (value=0.025, SHAP=+0.055), which indicates benign"
+        },
+        {
+          "feature": "api_freq__RegOpenKeyExW",
+          "feature_value": 0.025,
+          "shap_value": 0.018,
+          "behaviour_phrase": "frequency of `RegOpenKeyExW` API calls",
+          "explanation": "elevated frequency of `RegOpenKeyExW` API calls (value=0.025, SHAP=+0.018), which indicates benign"
+        },
+        {
+          "feature": "seq_api_diversity",
+          "feature_value": 1.0,
+          "shap_value": 0.0163,
+          "behaviour_phrase": "Distinct APIs divided by sequence length",
+          "explanation": "high Distinct APIs divided by sequence length (value=1, SHAP=+0.016), which indicates benign"
+        },
+        {
+          "feature": "seq_repeat_ratio",
+          "feature_value": 0.0,
+          "shap_value": 0.0154,
+          "behaviour_phrase": "repetition rate of consecutive/repeated API calls",
+          "explanation": "absence of repetition rate of consecutive/repeated API calls (value=0, SHAP=+0.015), which indicates benign"
+        },
+        {
+          "feature": "api_freq__RegQueryValueExW",
+          "feature_value": 0.025,
+          "shap_value": 0.0153,
+          "behaviour_phrase": "frequency of `RegQueryValueExW` API calls",
+          "explanation": "elevated frequency of `RegQueryValueExW` API calls (value=0.025, SHAP=+0.015), which indicates benign"
+        }
+      ]
+    },
+    {
+      "sample_id": "syn-ran-0004",
+      "true_family": "ransomware",
+      "predicted_family": "ransomware",
+      "confidence": 1.0,
+      "top_behaviors": [
+        {
+          "feature": "proc_cmd__vssadmin",
+          "feature_value": 1.0,
+          "shap_value": 0.0763,
+          "behaviour_phrase": "vssadmin was invoked (shadow-copy deletion signal)",
+          "explanation": "high vssadmin was invoked (shadow-copy deletion signal) (value=1, SHAP=+0.076), which indicates ransomware"
+        },
+        {
+          "feature": "proc_cmd__bcdedit",
+          "feature_value": 1.0,
+          "shap_value": 0.0528,
+          "behaviour_phrase": "bcdedit was invoked (boot/recovery tampering signal)",
+          "explanation": "high bcdedit was invoked (boot/recovery tampering signal) (value=1, SHAP=+0.053), which indicates ransomware"
+        },
+        {
+          "feature": "file_total_unique",
+          "feature_value": 51.0,
+          "shap_value": 0.0474,
+          "behaviour_phrase": "Unique paths across created, modified and deleted files",
+          "explanation": "high Unique paths across created, modified and deleted files (value=51, SHAP=+0.047), which indicates ransomware"
+        },
+        {
+          "feature": "api_freq__CryptEncrypt",
+          "feature_value": 0.104,
+          "shap_value": 0.0441,
+          "behaviour_phrase": "frequency of `CryptEncrypt` API calls",
+          "explanation": "elevated frequency of `CryptEncrypt` API calls (value=0.104, SHAP=+0.044), which indicates ransomware"
+        },
+        {
+          "feature": "api_tag_ratio__file_delete",
+          "feature_value": 0.112,
+          "shap_value": 0.0389,
+          "behaviour_phrase": "Share of API calls for the 'file_delete' behaviour (deletes files or shadow copies)",
+          "explanation": "elevated Share of API calls for the 'file_delete' behaviour (deletes files or shadow copies) (value=0.112, SHAP=+0.039), which indicates ransomware"
+        }
+      ]
+    },
+    {
+      "sample_id": "mal2019-tro-00022",
+      "true_family": "trojan",
+      "predicted_family": "spyware",
+      "confidence": 0.3173,
+      "top_behaviors": [
+        {
+          "feature": "seq_api_diversity",
+          "feature_value": 0.05,
+          "shap_value": 0.015,
+          "behaviour_phrase": "Distinct APIs divided by sequence length",
+          "explanation": "elevated Distinct APIs divided by sequence length (value=0.05, SHAP=+0.015), which indicates spyware"
+        },
+        {
+          "feature": "seq_entropy",
+          "feature_value": 3.0129,
+          "shap_value": 0.0129,
+          "behaviour_phrase": "diversity (Shannon entropy) of API calls",
+          "explanation": "high diversity (Shannon entropy) of API calls (value=3.01, SHAP=+0.013), which indicates spyware"
+        },
+        {
+          "feature": "seq_repeat_ratio",
+          "feature_value": 0.95,
+          "shap_value": 0.0124,
+          "behaviour_phrase": "repetition rate of consecutive/repeated API calls",
+          "explanation": "elevated repetition rate of consecutive/repeated API calls (value=0.95, SHAP=+0.012), which indicates spyware"
+        },
+        {
+          "feature": "api_cat_ratio__network",
+          "feature_value": 0.0,
+          "shap_value": 0.0092,
+          "behaviour_phrase": "Share of API calls in Cuckoo-style category 'network'",
+          "explanation": "absence of Share of API calls in Cuckoo-style category 'network' (value=0, SHAP=+0.009), which indicates spyware"
+        },
+        {
+          "feature": "seq_length",
+          "feature_value": 180.0,
+          "shap_value": 0.0091,
+          "behaviour_phrase": "total length of the API call sequence",
+          "explanation": "high total length of the API call sequence (value=180, SHAP=+0.009), which indicates spyware"
+        }
+      ]
+    },
+    {
+      "sample_id": "mal2019-bac-00003",
+      "true_family": "backdoor",
+      "predicted_family": "worm",
+      "confidence": 0.3913,
+      "top_behaviors": [
+        {
+          "feature": "seq_repeat_ratio",
+          "feature_value": 0.9889,
+          "shap_value": 0.0268,
+          "behaviour_phrase": "repetition rate of consecutive/repeated API calls",
+          "explanation": "elevated repetition rate of consecutive/repeated API calls (value=0.989, SHAP=+0.027), which indicates worm"
+        },
+        {
+          "feature": "seq_api_diversity",
+          "feature_value": 0.0111,
+          "shap_value": 0.0177,
+          "behaviour_phrase": "Distinct APIs divided by sequence length",
+          "explanation": "elevated Distinct APIs divided by sequence length (value=0.0111, SHAP=+0.018), which indicates worm"
+        },
+        {
+          "feature": "tfidf_bigram__LdrLoadDll|LdrGetProcedureAddress",
+          "feature_value": 0.41,
+          "shap_value": 0.0143,
+          "behaviour_phrase": "TF-IDF weight of API bigram 'LdrLoadDll -> LdrGetProcedureAddress' in the training vocabulary",
+          "explanation": "elevated TF-IDF weight of API bigram 'LdrLoadDll -> LdrGetProcedureAddress' in the training vocabulary (value=0.41, SHAP=+0.014), which indicates worm"
+        },
+        {
+          "feature": "seq_entropy",
+          "feature_value": 0.2864,
+          "shap_value": 0.0105,
+          "behaviour_phrase": "diversity (Shannon entropy) of API calls",
+          "explanation": "elevated diversity (Shannon entropy) of API calls (value=0.286, SHAP=+0.011), which indicates worm"
+        },
+        {
+          "feature": "tfidf_trigram__LdrLoadDll|LdrGetProcedureAddress|LdrGetProcedureAddress",
+          "feature_value": 0.329,
+          "shap_value": 0.0094,
+          "behaviour_phrase": "TF-IDF weight of API trigram 'LdrLoadDll -> LdrGetProcedureAddress -> LdrGetProcedureAddress' in the training vocabulary",
+          "explanation": "elevated TF-IDF weight of API trigram 'LdrLoadDll -> LdrGetProcedureAddress -> LdrGetProcedureAddress' in the training vocabulary (value=0.329, SHAP=+0.009), which indicates worm"
+        }
+      ]
+    },
+    {
+      "sample_id": "mal2019-wor-00560",
+      "true_family": "worm",
+      "predicted_family": "spyware",
+      "confidence": 0.3669,
+      "top_behaviors": [
+        {
+          "feature": "api_freq__NtClose",
+          "feature_value": 0.3125,
+          "shap_value": 0.0141,
+          "behaviour_phrase": "frequency of `NtClose` API calls",
+          "explanation": "elevated frequency of `NtClose` API calls (value=0.312, SHAP=+0.014), which indicates spyware"
+        },
+        {
+          "feature": "tfidf_trigram__NtOpenKey|NtQueryValueKey|NtClose",
+          "feature_value": 0.1587,
+          "shap_value": 0.0102,
+          "behaviour_phrase": "TF-IDF weight of API trigram 'NtOpenKey -> NtQueryValueKey -> NtClose' in the training vocabulary",
+          "explanation": "elevated TF-IDF weight of API trigram 'NtOpenKey -> NtQueryValueKey -> NtClose' in the training vocabulary (value=0.159, SHAP=+0.010), which indicates spyware"
+        },
+        {
+          "feature": "seq_api_diversity",
+          "feature_value": 0.3438,
+          "shap_value": 0.0095,
+          "behaviour_phrase": "Distinct APIs divided by sequence length",
+          "explanation": "elevated Distinct APIs divided by sequence length (value=0.344, SHAP=+0.010), which indicates spyware"
+        },
+        {
+          "feature": "seq_repeat_ratio",
+          "feature_value": 0.6562,
+          "shap_value": 0.0086,
+          "behaviour_phrase": "repetition rate of consecutive/repeated API calls",
+          "explanation": "elevated repetition rate of consecutive/repeated API calls (value=0.656, SHAP=+0.009), which indicates spyware"
+        },
+        {
+          "feature": "seq_entropy",
+          "feature_value": 2.6241,
+          "shap_value": 0.0083,
+          "behaviour_phrase": "diversity (Shannon entropy) of API calls",
+          "explanation": "high diversity (Shannon entropy) of API calls (value=2.62, SHAP=+0.008), which indicates spyware"
+        }
+      ]
+    },
+    {
+      "sample_id": "mal2019-spy-01101",
+      "true_family": "spyware",
+      "predicted_family": "spyware",
+      "confidence": 0.3133,
+      "top_behaviors": [
+        {
+          "feature": "seq_entropy",
+          "feature_value": 1.5692,
+          "shap_value": 0.0181,
+          "behaviour_phrase": "diversity (Shannon entropy) of API calls",
+          "explanation": "high diversity (Shannon entropy) of API calls (value=1.57, SHAP=+0.018), which indicates spyware"
+        },
+        {
+          "feature": "seq_api_diversity",
+          "feature_value": 0.0222,
+          "shap_value": 0.0125,
+          "behaviour_phrase": "Distinct APIs divided by sequence length",
+          "explanation": "elevated Distinct APIs divided by sequence length (value=0.0222, SHAP=+0.013), which indicates spyware"
+        },
+        {
+          "feature": "seq_length",
+          "feature_value": 180.0,
+          "shap_value": 0.0118,
+          "behaviour_phrase": "total length of the API call sequence",
+          "explanation": "high total length of the API call sequence (value=180, SHAP=+0.012), which indicates spyware"
+        },
+        {
+          "feature": "api_freq__NtOpenKey",
+          "feature_value": 0.0,
+          "shap_value": 0.009,
+          "behaviour_phrase": "frequency of `NtOpenKey` API calls",
+          "explanation": "absence of frequency of `NtOpenKey` API calls (value=0, SHAP=+0.009), which indicates spyware"
+        },
+        {
+          "feature": "api_cat_ratio__network",
+          "feature_value": 0.0,
+          "shap_value": 0.0072,
+          "behaviour_phrase": "Share of API calls in Cuckoo-style category 'network'",
+          "explanation": "absence of Share of API calls in Cuckoo-style category 'network' (value=0, SHAP=+0.007), which indicates spyware"
+        }
+      ]
+    }
+  ]
+}

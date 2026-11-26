@@ -1,0 +1,25 @@
+model_key,model_name,family,precision,recall,f1,support
+random_forest,Random Forest,benign,0.9688,0.9637,0.9662,193
+random_forest,Random Forest,ransomware,1.0,1.0,1.0,60
+random_forest,Random Forest,trojan,0.8955,0.8889,0.8922,135
+random_forest,Random Forest,backdoor,0.9259,0.8929,0.9091,84
+random_forest,Random Forest,worm,0.9302,0.9524,0.9412,84
+random_forest,Random Forest,spyware,0.9036,0.9375,0.9202,80
+xgboost,XGBoost,benign,0.9792,0.9741,0.9766,193
+xgboost,XGBoost,ransomware,1.0,1.0,1.0,60
+xgboost,XGBoost,trojan,0.913,0.9333,0.9231,135
+xgboost,XGBoost,backdoor,0.9487,0.881,0.9136,84
+xgboost,XGBoost,worm,0.9205,0.9643,0.9419,84
+xgboost,XGBoost,spyware,0.9,0.9,0.9,80
+svm,SVM,benign,0.9326,0.9326,0.9326,193
+svm,SVM,ransomware,1.0,1.0,1.0,60
+svm,SVM,trojan,0.8214,0.8519,0.8364,135
+svm,SVM,backdoor,0.869,0.869,0.869,84
+svm,SVM,worm,0.9294,0.9405,0.9349,84
+svm,SVM,spyware,0.9459,0.875,0.9091,80
+logistic_regression,Logistic Regression,benign,0.9482,0.9482,0.9482,193
+logistic_regression,Logistic Regression,ransomware,0.9836,1.0,0.9917,60
+logistic_regression,Logistic Regression,trojan,0.854,0.8667,0.8603,135
+logistic_regression,Logistic Regression,backdoor,0.8765,0.8452,0.8606,84
+logistic_regression,Logistic Regression,worm,0.9186,0.9405,0.9294,84
+logistic_regression,Logistic Regression,spyware,0.9103,0.8875,0.8987,80

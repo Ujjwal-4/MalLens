@@ -1,0 +1,12 @@
+field,samples_with_value,coverage_pct,median_items_when_present
+created_files,2329,97.45,10.0
+modified_files,2329,97.45,9.0
+child_processes,2216,92.72,7.0
+registry_keys,2214,92.64,5.0
+ports,2114,88.45,2.0
+http_hosts,2050,85.77,3.0
+dns_queries,2045,85.56,4.0
+ip_addresses,2044,85.52,4.0
+deleted_files,1831,76.61,2.0
+registry_deletes,1157,48.41,1.0
+injected_processes,1151,48.16,1.0
