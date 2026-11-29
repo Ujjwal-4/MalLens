@@ -3,55 +3,55 @@
   "best_test_model_key": "xgboost",
   "best_test_model_name": "XGBoost",
   "misclassified_count": 35,
-  "error_analysis_summary": "35 of 636 held-out test samples were misclassified (`backdoor -> spyware` (5), `benign -> trojan` (5), `backdoor -> trojan` (4), `trojan -> benign` (4), `spyware -> worm` (4), `trojan -> spyware` (3), `spyware -> backdoor` (2), `spyware -> trojan` (2), `worm -> backdoor` (2), `trojan -> worm` (2), `backdoor -> worm` (1), `worm -> trojan` (1)). Errors concentrate on short/evasive traces or samples invoking shared Windows discovery, file-enumeration, and persistence APIs across related families.",
+  "error_analysis_summary": "35 of 636 held-out test samples were misclassified (`backdoor -> spyware` (5), `benign -> trojan` (5), `trojan -> spyware` (4), `trojan -> benign` (4), `trojan -> worm` (3), `backdoor -> worm` (3), `spyware -> worm` (3), `backdoor -> trojan` (2), `worm -> backdoor` (2), `spyware -> backdoor` (2), `spyware -> trojan` (1), `worm -> trojan` (1)). Errors concentrate on short/evasive traces or samples invoking shared Windows discovery, file-enumeration, and persistence APIs across related families.",
   "models": [
     {
       "model_key": "random_forest",
       "model_name": "Random Forest",
-      "accuracy": 0.9371,
-      "macro_precision": 0.9373,
-      "macro_recall": 0.9392,
-      "macro_f1": 0.9382,
-      "weighted_f1": 0.9371,
-      "roc_auc_ovr_macro": 0.9961,
-      "pr_auc_macro": 0.9854,
-      "cv_f1_macro_mean": 0.9318
+      "accuracy": 0.934,
+      "macro_precision": 0.9357,
+      "macro_recall": 0.9359,
+      "macro_f1": 0.9356,
+      "weighted_f1": 0.9339,
+      "roc_auc_ovr_macro": 0.9959,
+      "pr_auc_macro": 0.9848,
+      "cv_f1_macro_mean": 0.9371
     },
     {
       "model_key": "xgboost",
       "model_name": "XGBoost",
       "accuracy": 0.945,
-      "macro_precision": 0.9436,
-      "macro_recall": 0.9421,
-      "macro_f1": 0.9425,
-      "weighted_f1": 0.9449,
-      "roc_auc_ovr_macro": 0.9968,
-      "pr_auc_macro": 0.987,
-      "cv_f1_macro_mean": 0.9323
+      "macro_precision": 0.942,
+      "macro_recall": 0.9438,
+      "macro_f1": 0.9424,
+      "weighted_f1": 0.945,
+      "roc_auc_ovr_macro": 0.9967,
+      "pr_auc_macro": 0.9866,
+      "cv_f1_macro_mean": 0.9351
     },
     {
       "model_key": "svm",
       "model_name": "SVM",
-      "accuracy": 0.9072,
-      "macro_precision": 0.9164,
-      "macro_recall": 0.9115,
-      "macro_f1": 0.9137,
-      "weighted_f1": 0.9075,
-      "roc_auc_ovr_macro": 0.9776,
-      "pr_auc_macro": 0.9174,
-      "cv_f1_macro_mean": 0.9186
+      "accuracy": 0.9355,
+      "macro_precision": 0.9335,
+      "macro_recall": 0.9309,
+      "macro_f1": 0.9319,
+      "weighted_f1": 0.9357,
+      "roc_auc_ovr_macro": 0.9908,
+      "pr_auc_macro": 0.9719,
+      "cv_f1_macro_mean": 0.925
     },
     {
       "model_key": "logistic_regression",
       "model_name": "Logistic Regression",
-      "accuracy": 0.9135,
-      "macro_precision": 0.9152,
-      "macro_recall": 0.9147,
-      "macro_f1": 0.9148,
-      "weighted_f1": 0.9134,
-      "roc_auc_ovr_macro": 0.9771,
-      "pr_auc_macro": 0.9551,
-      "cv_f1_macro_mean": 0.9171
+      "accuracy": 0.9182,
+      "macro_precision": 0.9174,
+      "macro_recall": 0.918,
+      "macro_f1": 0.9176,
+      "weighted_f1": 0.9182,
+      "roc_auc_ovr_macro": 0.9874,
+      "pr_auc_macro": 0.9691,
+      "cv_f1_macro_mean": 0.9203
     }
   ]
 }

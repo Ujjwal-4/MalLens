@@ -1,51 +1,51 @@
 feature_name,mean_abs_shap,model_importance,plain_english
-api_cat_ratio__network,0.057029,0.020662,Share of API calls in Cuckoo-style category 'network'
-proc_cmd__vssadmin,0.056646,0.021984,vssadmin was invoked (shadow-copy deletion signal)
-api_freq__FindFirstFileW,0.052695,0.016219,frequency of `FindFirstFileW` API calls
-api_tag_count__keylog,0.046573,0.019766,Number of API calls for the 'keylog' behaviour (captures keystrokes)
-api_freq__FindNextFileW,0.042126,0.010498,frequency of `FindNextFileW` API calls
-proc_cmd__bcdedit,0.040047,0.014815,bcdedit was invoked (boot/recovery tampering signal)
-api_freq__closesocket,0.039447,0.017347,frequency of `closesocket` API calls
-api_freq__RegCloseKey,0.036057,0.010354,frequency of `RegCloseKey` API calls
-file_total_unique,0.035971,0.016301,"Unique paths across created, modified and deleted files"
-api_freq__CryptEncrypt,0.034789,0.012922,frequency of `CryptEncrypt` API calls
-api_tag_ratio__discovery,0.033729,0.0129,Share of API calls for the 'discovery' behaviour (enumerates system or file resources)
-api_freq__GetLogicalDrives,0.033676,0.010748,frequency of `GetLogicalDrives` API calls
-api_tag_count__screenshot,0.033039,0.012643,Number of API calls for the 'screenshot' behaviour (captures screen content)
-proc_cmd__cmd,0.030807,0.008862,cmd.exe was invoked
-api_cat_ratio__ui,0.030789,0.010938,Share of API calls in Cuckoo-style category 'ui'
-api_tag_ratio__injection,0.029396,0.00969,Share of API calls for the 'injection' behaviour (injects code into other processes)
-api_tag_ratio__clipboard,0.027895,0.012661,Share of API calls for the 'clipboard' behaviour (reads clipboard data)
-api_tag_ratio__file_delete,0.027446,0.012777,Share of API calls for the 'file_delete' behaviour (deletes files or shadow copies)
-api_freq__CoInitializeEx,0.026493,0.010773,frequency of `CoInitializeEx` API calls
-api_freq__recv,0.026426,0.010326,frequency of `recv` API calls
-api_cat_ratio__file,0.025859,0.01196,Share of API calls in Cuckoo-style category 'file'
-api_freq__CopyFileW,0.025538,0.011983,frequency of `CopyFileW` API calls
-api_freq__GetDriveTypeW,0.025496,0.007793,frequency of `GetDriveTypeW` API calls
-proc_injection_count,0.025193,0.00816,Number of injection-indicator API calls
-api_cat_ratio__crypto,0.024502,0.00922,Share of API calls in Cuckoo-style category 'crypto'
-api_tag_count__lateral,0.024403,0.009465,Number of API calls for the 'lateral' behaviour (probes network shares or remote hosts)
-proc_suspicious_command_count,0.023836,0.005359,Number of suspicious command-line flags triggered
-api_tag_count__clipboard,0.023801,0.009715,Number of API calls for the 'clipboard' behaviour (reads clipboard data)
-api_tag_ratio__lateral,0.023754,0.009166,Share of API calls for the 'lateral' behaviour (probes network shares or remote hosts)
-proc_cmd__net_use,0.023312,0.007233,a network share was mounted with net use
-api_tag_ratio__screenshot,0.023247,0.009583,Share of API calls for the 'screenshot' behaviour (captures screen content)
-api_freq__WinHttpReceiveResponse,0.02323,0.01075,frequency of `WinHttpReceiveResponse` API calls
-api_freq__connect,0.022598,0.008195,frequency of `connect` API calls
-api_freq__send,0.022489,0.007063,frequency of `send` API calls
-api_tag_count__file_write,0.021257,0.010887,Number of API calls for the 'file_write' behaviour (writes or encrypts file content)
-api_cat_ratio__process,0.021218,0.010248,Share of API calls in Cuckoo-style category 'process'
-reg_has_service_key,0.020923,0.005447,1 if a Windows Services registry key was observed
-api_tag_ratio__file_create,0.02072,0.010035,Share of API calls for the 'file_create' behaviour (creates files)
-file_deleted_count,0.019891,0.008828,Unique file paths recorded as deleted
-api_tag_ratio__crypto,0.019882,0.006394,Share of API calls for the 'crypto' behaviour (uses cryptographic APIs)
-api_tag_count__crypto,0.019529,0.007169,Number of API calls for the 'crypto' behaviour (uses cryptographic APIs)
-seq_api_diversity,0.018564,0.005818,Distinct APIs divided by sequence length
-reg_has_run_key,0.018248,0.005766,1 if a Run/RunOnce persistence key was observed
-api_tag_count__file_delete,0.018084,0.008274,Number of API calls for the 'file_delete' behaviour (deletes files or shadow copies)
-api_tag_count__persistence,0.01763,0.004751,Number of API calls for the 'persistence' behaviour (writes persistence configuration)
-tfidf_bigram__closesocket|Sleep,0.017476,0.007419,TF-IDF weight of API bigram 'closesocket -> Sleep' in the training vocabulary
-api_tag_ratio__process_create,0.017406,0.006529,Share of API calls for the 'process_create' behaviour (spawns child processes)
-api_freq__ReadFile,0.017151,0.005033,frequency of `ReadFile` API calls
-api_freq__CloseHandle,0.016502,0.005194,frequency of `CloseHandle` API calls
-api_freq__GetWindowTextW,0.016432,0.007693,frequency of `GetWindowTextW` API calls
+api_cat_ratio__network,0.062146,0.025083,Share of API calls in Cuckoo-style category 'network'
+api_freq__FindNextFileW,0.043618,0.011701,frequency of `FindNextFileW` API calls
+api_freq__FindFirstFileW,0.042222,0.013275,frequency of `FindFirstFileW` API calls
+proc_cmd__vssadmin,0.041464,0.015801,vssadmin was invoked (shadow-copy deletion signal)
+proc_cmd__bcdedit,0.041227,0.015569,bcdedit was invoked (boot/recovery tampering signal)
+api_freq__ReadFile,0.036161,0.009871,frequency of `ReadFile` API calls
+api_freq__GetLogicalDrives,0.035757,0.011504,frequency of `GetLogicalDrives` API calls
+api_tag_count__keylog,0.035028,0.013847,Number of API calls for the 'keylog' behaviour (captures keystrokes)
+file_total_unique,0.034888,0.015655,"Unique paths across created, modified and deleted files"
+api_cat_ratio__ui,0.034637,0.012827,Share of API calls in Cuckoo-style category 'ui'
+api_freq__CoInitializeEx,0.03345,0.013083,frequency of `CoInitializeEx` API calls
+api_cat_ratio__crypto,0.032189,0.01209,Share of API calls in Cuckoo-style category 'crypto'
+api_freq__CryptEncrypt,0.031786,0.0118,frequency of `CryptEncrypt` API calls
+api_tag_ratio__crypto,0.031691,0.011728,Share of API calls for the 'crypto' behaviour (uses cryptographic APIs)
+api_tag_count__clipboard,0.029456,0.01115,Number of API calls for the 'clipboard' behaviour (reads clipboard data)
+api_freq__closesocket,0.02879,0.011993,frequency of `closesocket` API calls
+api_freq__CopyFileW,0.028705,0.01367,frequency of `CopyFileW` API calls
+api_tag_ratio__lateral,0.026945,0.011328,Share of API calls for the 'lateral' behaviour (probes network shares or remote hosts)
+api_tag_ratio__discovery,0.026726,0.011494,Share of API calls for the 'discovery' behaviour (enumerates system or file resources)
+api_tag_ratio__clipboard,0.026617,0.01222,Share of API calls for the 'clipboard' behaviour (reads clipboard data)
+api_freq__recv,0.025427,0.009164,frequency of `recv` API calls
+api_tag_ratio__screenshot,0.025052,0.010312,Share of API calls for the 'screenshot' behaviour (captures screen content)
+api_freq__RegCloseKey,0.024644,0.007622,frequency of `RegCloseKey` API calls
+api_tag_count__lateral,0.02432,0.010099,Number of API calls for the 'lateral' behaviour (probes network shares or remote hosts)
+proc_cmd__net_use,0.024171,0.006908,a network share was mounted with net use
+file_deleted_count,0.023003,0.009594,Unique file paths recorded as deleted
+api_tag_count__crypto,0.022583,0.008406,Number of API calls for the 'crypto' behaviour (uses cryptographic APIs)
+api_tag_count__screenshot,0.02229,0.008223,Number of API calls for the 'screenshot' behaviour (captures screen content)
+reg_has_service_key,0.021807,0.005458,1 if a Windows Services registry key was observed
+api_freq__GetDriveTypeW,0.021578,0.006893,frequency of `GetDriveTypeW` API calls
+proc_injection_count,0.021247,0.006616,Number of injection-indicator API calls
+file_modified_count,0.020859,0.009081,Unique file paths recorded as modified or written
+api_tag_ratio__keylog,0.020569,0.008382,Share of API calls for the 'keylog' behaviour (captures keystrokes)
+api_tag_ratio__injection,0.020558,0.007902,Share of API calls for the 'injection' behaviour (injects code into other processes)
+api_cat_ratio__file,0.020378,0.009393,Share of API calls in Cuckoo-style category 'file'
+api_tag_ratio__file_delete,0.020276,0.010211,Share of API calls for the 'file_delete' behaviour (deletes files or shadow copies)
+api_tag_count__file_delete,0.019711,0.009638,Number of API calls for the 'file_delete' behaviour (deletes files or shadow copies)
+seq_repeat_ratio,0.019348,0.006315,repetition rate of consecutive/repeated API calls
+api_tag_ratio__process_create,0.019093,0.007089,Share of API calls for the 'process_create' behaviour (spawns child processes)
+proc_cmd__rundll32,0.019045,0.006761,rundll32 was invoked
+proc_cmd__cmd,0.018021,0.004793,cmd.exe was invoked
+api_freq__WinHttpReceiveResponse,0.018009,0.008639,frequency of `WinHttpReceiveResponse` API calls
+api_freq__send,0.0176,0.006075,frequency of `send` API calls
+net_private_ip_ratio,0.017512,0.007072,Share of remote IPs in RFC 1918 / IPv6 ULA private ranges
+api_tag_ratio__file_create,0.016891,0.008442,Share of API calls for the 'file_create' behaviour (creates files)
+api_tag_ratio__persistence,0.01686,0.005116,Share of API calls for the 'persistence' behaviour (writes persistence configuration)
+proc_suspicious_command_count,0.016713,0.004542,Number of suspicious command-line flags triggered
+seq_api_diversity,0.016653,0.005683,Distinct APIs divided by sequence length
+api_freq__connect,0.016366,0.005974,frequency of `connect` API calls
+api_freq__CloseHandle,0.01617,0.004974,frequency of `CloseHandle` API calls

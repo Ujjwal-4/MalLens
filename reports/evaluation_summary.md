@@ -1,16 +1,16 @@
 # Phase 4 — Held-out Test Evaluation Summary
 
 - **Test samples:** 636
-- **Top test model:** XGBoost (`macro_f1=0.9425`, `accuracy=0.9450`)
+- **Top test model:** XGBoost (`macro_f1=0.9424`, `accuracy=0.9450`)
 
 ## Model Comparison
 
 | model_key | model_name | accuracy | macro_precision | macro_recall | macro_f1 | weighted_f1 | roc_auc_ovr_macro | pr_auc_macro | cv_f1_macro_mean |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| xgboost | XGBoost | 0.945 | 0.9436 | 0.9421 | 0.9425 | 0.9449 | 0.9968 | 0.987 | 0.9323 |
-| random_forest | Random Forest | 0.9371 | 0.9373 | 0.9392 | 0.9382 | 0.9371 | 0.9961 | 0.9854 | 0.9318 |
-| logistic_regression | Logistic Regression | 0.9135 | 0.9152 | 0.9147 | 0.9148 | 0.9134 | 0.9771 | 0.9551 | 0.9171 |
-| svm | SVM | 0.9072 | 0.9164 | 0.9115 | 0.9137 | 0.9075 | 0.9776 | 0.9174 | 0.9186 |
+| xgboost | XGBoost | 0.945 | 0.942 | 0.9438 | 0.9424 | 0.945 | 0.9967 | 0.9866 | 0.9351 |
+| random_forest | Random Forest | 0.934 | 0.9357 | 0.9359 | 0.9356 | 0.9339 | 0.9959 | 0.9848 | 0.9371 |
+| svm | SVM | 0.9355 | 0.9335 | 0.9309 | 0.9319 | 0.9357 | 0.9908 | 0.9719 | 0.925 |
+| logistic_regression | Logistic Regression | 0.9182 | 0.9174 | 0.918 | 0.9176 | 0.9182 | 0.9874 | 0.9691 | 0.9203 |
 
 ## Per-Family Metrics (XGBoost)
 
@@ -18,11 +18,11 @@
 | --- | --- | --- | --- | --- |
 | benign | 0.9792 | 0.9741 | 0.9766 | 193 |
 | ransomware | 1.0 | 1.0 | 1.0 | 60 |
-| trojan | 0.913 | 0.9333 | 0.9231 | 135 |
+| trojan | 0.9323 | 0.9185 | 0.9254 | 135 |
 | backdoor | 0.9487 | 0.881 | 0.9136 | 84 |
-| worm | 0.9205 | 0.9643 | 0.9419 | 84 |
-| spyware | 0.9 | 0.9 | 0.9 | 80 |
+| worm | 0.9 | 0.9643 | 0.931 | 84 |
+| spyware | 0.8916 | 0.925 | 0.908 | 80 |
 
 ## Error Analysis
 
-35 of 636 held-out test samples were misclassified (`backdoor -> spyware` (5), `benign -> trojan` (5), `backdoor -> trojan` (4), `trojan -> benign` (4), `spyware -> worm` (4), `trojan -> spyware` (3), `spyware -> backdoor` (2), `spyware -> trojan` (2), `worm -> backdoor` (2), `trojan -> worm` (2), `backdoor -> worm` (1), `worm -> trojan` (1)). Errors concentrate on short/evasive traces or samples invoking shared Windows discovery, file-enumeration, and persistence APIs across related families.
+35 of 636 held-out test samples were misclassified (`backdoor -> spyware` (5), `benign -> trojan` (5), `trojan -> spyware` (4), `trojan -> benign` (4), `trojan -> worm` (3), `backdoor -> worm` (3), `spyware -> worm` (3), `backdoor -> trojan` (2), `worm -> backdoor` (2), `spyware -> backdoor` (2), `spyware -> trojan` (1), `worm -> trojan` (1)). Errors concentrate on short/evasive traces or samples invoking shared Windows discovery, file-enumeration, and persistence APIs across related families.

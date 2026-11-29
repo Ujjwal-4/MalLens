@@ -74,6 +74,7 @@ def get_cached_resources() -> dict[str, Any]:
     return load_resources()
 
 
+@st.cache_data(show_spinner=False)
 def parse_uploaded_bytes(payload: bytes, filename: str) -> pd.DataFrame:
     """Parse uploaded JSON or CSV bytes using the canonical Phase 1 loader."""
     suffix = Path(filename).suffix.lower() or ".json"
@@ -87,17 +88,21 @@ def parse_uploaded_bytes(payload: bytes, filename: str) -> pd.DataFrame:
             # Support MalBehavD-V1 format: sha256, labels, 0, 1, 2, ...
             if {"sha256", "labels"}.issubset(raw_df.columns) and "0" in raw_df.columns:
                 api_cols = [c for c in raw_df.columns if c not in ("sha256", "labels")]
+                shas = raw_df["sha256"].astype(str).tolist()
+                lbls = raw_df["labels"].astype(str).tolist()
                 rows = []
-                for _, r in raw_df.head(100).iterrows():
+                for sha, lbl_raw, api_vals in zip(
+                    shas, lbls, raw_df[api_cols].itertuples(index=False, name=None)
+                ):
                     apis = [
-                        str(r[c]).strip()
-                        for c in api_cols
-                        if isinstance(r[c], str) and str(r[c]).strip()
+                        val.strip()
+                        for val in api_vals
+                        if isinstance(val, str) and val.strip()
                     ]
-                    lbl = "benign" if str(r["labels"]).strip() == "0" else "trojan"
+                    lbl = "benign" if lbl_raw.strip() == "0" else "trojan"
                     rows.append(
                         {
-                            "sample_id": str(r["sha256"])[:16],
+                            "sample_id": sha[:16],
                             "family": lbl,
                             "api_sequence": ";".join(apis),
                         }
@@ -282,6 +287,10 @@ def main() -> None:
     col2.metric("Confidence", f"{result['confidence']:.1%}")
     col3.metric("API Calls", result["api_count"])
     col4.metric("Extracted IOCs", total_iocs)
+    if result["true_family"] and result["true_family"] != "unknown":
+        match_ok = result["true_family"] == result["predicted_family"]
+        badge = "MATCH" if match_ok else "MISMATCH"
+        st.caption(f"Ground-truth label in file: `{result['true_family'].upper()}` ({badge})")
 
     left, right = st.columns([1.0, 1.35])
     with left:
@@ -291,8 +300,20 @@ def main() -> None:
                 "Family": list(result["probabilities"].keys()),
                 "Probability": list(result["probabilities"].values()),
             }
-        ).sort_values("Probability", ascending=False)
-        st.bar_chart(prob_df.set_index("Family"))
+        ).sort_values("Probability", ascending=True)
+        fig_prob, ax_prob = plt.subplots(figsize=(5.5, 3.0))
+        colors = [
+            "#E45756" if fam == result["predicted_family"] else "#4C78A8"
+            for fam in prob_df["Family"]
+        ]
+        ax_prob.barh(prob_df["Family"], prob_df["Probability"], color=colors)
+        ax_prob.set_xlim(0.0, 1.05)
+        ax_prob.set_xlabel("Predicted Probability")
+        for idx, val in enumerate(prob_df["Probability"]):
+            ax_prob.text(val + 0.015, idx, f"{val:.1%}", va="center", fontsize=8.5)
+        fig_prob.tight_layout()
+        st.pyplot(fig_prob, use_container_width=True)
+        plt.close(fig_prob)
 
         st.subheader("Top 5 Contributing Behaviours")
         for idx, item in enumerate(result["top_behaviors"], start=1):

@@ -1,7 +1,7 @@
 column,missing,missing_pct
-sandbox_score,117,4.9
-sample_size_bytes,78,3.26
-sandbox_duration_sec,37,1.55
+sandbox_score,2712,54.4
+sample_size_bytes,2673,53.62
+sandbox_duration_sec,2632,52.8
 api_sequence,0,0.0
 child_processes,0,0.0
 created_files,0,0.0

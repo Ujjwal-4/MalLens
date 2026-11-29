@@ -4,52 +4,52 @@
 
 ## Overview
 
-- Samples: **2,390**
+- Samples: **4,985**
 - Families: **6**
-- Total API calls: **219,062**
-- Median sequence length: **91** calls
+- Total API calls: **527,469**
+- Median sequence length: **98** calls
 - Source formats: sequence_csv
 
 ## Class distribution
 
 | Family | Samples | Share |
 |---|---:|---:|
-| benign | 535 | 22.4% |
-| ransomware | 307 | 12.8% |
-| trojan | 435 | 18.2% |
-| backdoor | 371 | 15.5% |
-| worm | 398 | 16.6% |
-| spyware | 344 | 14.4% |
+| benign | 1,034 | 20.7% |
+| ransomware | 307 | 6.2% |
+| trojan | 1,331 | 26.7% |
+| backdoor | 771 | 15.5% |
+| worm | 798 | 16.0% |
+| spyware | 744 | 14.9% |
 
 ## Sequence length
 
 | Family | Mean | Median | Min | Max | p95 |
 |---|---:|---:|---:|---:|---:|
-| benign | 75.6 | 77 | 13 | 108 | 104 |
+| benign | 61.7 | 62 | 10 | 153 | 104 |
 | ransomware | 109.5 | 111 | 18 | 147 | 143 |
-| trojan | 84.8 | 85 | 14 | 117 | 115 |
-| backdoor | 100.0 | 101 | 14 | 138 | 132 |
-| worm | 94.4 | 96 | 15 | 128 | 125 |
-| spyware | 97.2 | 97 | 16 | 133 | 129 |
+| trojan | 93.6 | 84 | 10 | 180 | 180 |
+| backdoor | 134.4 | 131 | 12 | 180 | 180 |
+| worm | 130.4 | 122 | 10 | 180 | 180 |
+| spyware | 131.3 | 125 | 16 | 180 | 180 |
 
 ## Missing values
 
 | Column | Missing | Missing % |
 |---|---:|---:|
-| sandbox_score | 117 | 4.90% |
-| sample_size_bytes | 78 | 3.26% |
-| sandbox_duration_sec | 37 | 1.55% |
+| sandbox_score | 2,712 | 54.40% |
+| sample_size_bytes | 2,673 | 53.62% |
+| sandbox_duration_sec | 2,632 | 52.80% |
 
 Required fields (`sample_id`, `family`, `api_sequence`) are complete; missingness is confined to optional sandbox metadata.
 
 ## Duplicates and leakage risk
 
-- Unique API sequences: **2,350**
-- Exact duplicate groups: **40**
-- Extra duplicate rows: **40**
-- Duplicate API bags (order-insensitive): **40**
-- Distinct pairs with 5-gram cosine >= 0.80: **30**
-- Unique sequences involved in near-duplicate pairs: **60**
+- Unique API sequences: **4,424**
+- Exact duplicate groups: **214**
+- Extra duplicate rows: **561**
+- Duplicate API bags (order-insensitive): **240**
+- Distinct pairs with 5-gram cosine >= 0.80: **372,007**
+- Unique sequences involved in near-duplicate pairs: **1,352**
 
 Phase 2 removes duplicates **before** the train/test split to prevent leakage.
 
@@ -57,37 +57,37 @@ Phase 2 removes duplicates **before** the train/test split to prevent leakage.
 
 | Field | Coverage | Median items |
 |---|---:|---:|
-| created_files | 97.5% | 10.0 |
-| modified_files | 97.5% | 9.0 |
-| child_processes | 92.7% | 7.0 |
-| registry_keys | 92.6% | 5.0 |
-| ports | 88.5% | 2.0 |
-| http_hosts | 85.8% | 3.0 |
-| dns_queries | 85.6% | 4.0 |
-| ip_addresses | 85.5% | 4.0 |
-| deleted_files | 76.6% | 2.0 |
-| registry_deletes | 48.4% | 1.0 |
-| injected_processes | 48.2% | 1.0 |
+| created_files | 46.7% | 10.0 |
+| modified_files | 46.7% | 9.0 |
+| child_processes | 44.5% | 7.0 |
+| registry_keys | 44.4% | 5.0 |
+| ports | 42.4% | 2.0 |
+| http_hosts | 41.1% | 3.0 |
+| dns_queries | 41.0% | 4.0 |
+| ip_addresses | 41.0% | 4.0 |
+| deleted_files | 36.7% | 2.0 |
+| registry_deletes | 23.2% | 1.0 |
+| injected_processes | 23.1% | 1.0 |
 
 ## Most frequent APIs overall
 
 | Rank | API | Count |
 |---:|---|---:|
-| 1 | `Sleep` | 13,704 |
-| 2 | `WriteFile` | 10,038 |
-| 3 | `RegSetValueExW` | 9,884 |
-| 4 | `CreateFileW` | 9,184 |
-| 5 | `CloseHandle` | 8,162 |
-| 6 | `CopyFileW` | 6,902 |
-| 7 | `CreateProcessW` | 5,749 |
-| 8 | `FindFirstFileW` | 5,390 |
-| 9 | `RegCreateKeyExW` | 4,722 |
-| 10 | `ReadFile` | 4,257 |
-| 11 | `RegCloseKey` | 4,111 |
-| 12 | `FindNextFileW` | 3,779 |
-| 13 | `GetSystemInfo` | 3,565 |
-| 14 | `send` | 2,813 |
-| 15 | `GetProcAddress` | 2,705 |
+| 1 | `LdrGetProcedureAddress` | 118,041 |
+| 2 | `NtAllocateVirtualMemory` | 18,102 |
+| 3 | `NtClose` | 16,261 |
+| 4 | `Sleep` | 13,704 |
+| 5 | `GetSystemMetrics` | 10,187 |
+| 6 | `RegSetValueExW` | 9,975 |
+| 7 | `LoadStringA` | 9,603 |
+| 8 | `WriteFile` | 9,050 |
+| 9 | `LdrLoadDll` | 8,202 |
+| 10 | `CloseHandle` | 8,162 |
+| 11 | `CreateFileW` | 8,161 |
+| 12 | `LdrGetDllHandle` | 7,682 |
+| 13 | `Process32NextW` | 5,487 |
+| 14 | `RegCloseKey` | 5,466 |
+| 15 | `CreateProcessW` | 5,030 |
 
 ## Figures
 
