@@ -26,6 +26,7 @@ from typing import Any
 import joblib
 import numpy as np
 import pandas as pd
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import GridSearchCV, RandomizedSearchCV, StratifiedKFold
@@ -80,7 +81,7 @@ def build_model_specs(
     if fast:
         rf_params = {"n_estimators": [100], "max_depth": [20, None]}
         xgb_params = {"n_estimators": [120], "max_depth": [6], "learning_rate": [0.1]}
-        svm_params = {"clf__C": [1.0], "clf__kernel": ["linear"]}
+        svm_params = {"clf__estimator__C": [1.0], "clf__estimator__kernel": ["linear"]}
         lr_params = {"clf__C": [1.0]}
     else:
         rf_params = {
@@ -95,9 +96,9 @@ def build_model_specs(
             "subsample": [0.8, 1.0],
         }
         svm_params = {
-            "clf__C": [0.5, 1.0, 5.0],
-            "clf__kernel": ["linear", "rbf"],
-            "clf__gamma": ["scale"],
+            "clf__estimator__C": [0.5, 1.0, 5.0],
+            "clf__estimator__kernel": ["linear", "rbf"],
+            "clf__estimator__gamma": ["scale"],
         }
         lr_params = {
             "clf__C": [0.1, 1.0, 5.0, 10.0],
@@ -141,10 +142,10 @@ def build_model_specs(
                     ("scaler", StandardScaler(with_mean=False)),
                     (
                         "clf",
-                        SVC(
-                            probability=True,
-                            class_weight="balanced",
-                            random_state=seed,
+                        CalibratedClassifierCV(
+                            SVC(class_weight="balanced", random_state=seed),
+                            cv=3,
+                            ensemble=False,
                         ),
                     ),
                 ]

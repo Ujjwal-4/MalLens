@@ -70,7 +70,7 @@ On macOS/Linux use `source .venv/bin/activate` and the same `python -m ...` comm
 | Clean train/test split metadata | `data/processed/features_meta.csv` |
 | Split assignments | `data/processed/train_test_split.csv` |
 | Removed duplicate audit trail | `data/processed/removed_duplicates.csv` |
-| Full sparse feature matrix (1,010 columns) | `data/processed/features_all.npz` |
+| Full sparse feature matrix (`1,010` synthetic / `1,024` hybrid cols) | `data/processed/features_all.npz` |
 | Feature names, in matrix column order | `data/processed/feature_names.json` |
 | Interpretable dense feature table | `data/processed/features_dense.csv` |
 | Feature dictionary (name, description, source) | `data/processed/feature_dictionary.csv` |
@@ -150,23 +150,29 @@ citation requirements before redistributing it. **Do not execute samples.**
 ## Project structure
 
 ```
-AI_TA2/
-├─ data/raw/                 # synthetic input + Cuckoo/CAPE reports
-├─ data/processed/           # canonical samples.jsonl + manifest
-├─ notebooks/01_eda.ipynb    # thin notebook over src.eda
+MalLens/
+├─ data/raw/                    # synthetic input, Cuckoo/CAPE JSONs, verified_demo_samples.csv
+├─ data/processed/              # canonical samples.jsonl, features, dictionary, manifest
+├─ notebooks/01_eda.ipynb       # thin notebook over src.eda
 ├─ src/
-│  ├─ config.py              # paths, families, seed
-│  ├─ utils.py               # logging, seeding, JSON helpers
-│  ├─ api_semantics.py       # static API -> behaviour tags
-│  ├─ similarity.py          # stateless 5-gram hashing (dedup/leakage audit)
-│  ├─ generate_synthetic.py  # safe demo data generator
-│  ├─ data.py                # CSV / Cuckoo loaders, canonical schema, validation
-│  ├─ eda.py                 # Phase 1 analysis + plots
-│  └─ features.py            # Phase 2 dedup, split, features, class weights
-├─ models/                   # fitted artifacts (Phase 3+)
-├─ reports/figures, tables/  # generated outputs
-├─ app/                      # Streamlit demo (Phase 6)
-└─ tests/                    # pytest sanity checks (Phase 1 + 2)
+│  ├─ config.py                 # paths, families, seed
+│  ├─ utils.py                  # logging, seeding, JSON helpers
+│  ├─ api_semantics.py          # static API -> behaviour tags
+│  ├─ similarity.py             # stateless 5-gram hashing (dedup/leakage audit)
+│  ├─ generate_synthetic.py     # safe demo data generator
+│  ├─ prepare_hybrid_dataset.py # auto-downloads MalBehavD-V1 & Mal-API-2019 + merges synthetic
+│  ├─ build_verified_demo_csv.py# exports 20 verified test samples per family
+│  ├─ build_presentation.py     # generates 5-slide PowerPoint deck
+│  ├─ data.py                   # CSV / Cuckoo loaders, canonical schema, validation
+│  ├─ eda.py                    # Phase 1 analysis + plots
+│  ├─ features.py               # Phase 2 dedup, split, features, class weights
+│  ├─ train.py                  # Phase 3 RF / XGBoost / SVM / LogReg + 5-fold CV
+│  ├─ evaluate.py               # Phase 4 test metrics, ROC/PR, confusion matrix, error analysis
+│  └─ explain.py                # Phase 5 SHAP global/local + plain-English behaviours
+├─ models/                      # best_model.joblib + feature_artifacts/
+├─ reports/                     # figures, tables, evaluation/explainability summaries, PPTX
+├─ app/streamlit_app.py         # Phase 6 Streamlit SOC triage demo
+└─ tests/                       # 29 pytest checks across Phases 1–6
 ```
 
 ### Canonical schema
@@ -324,11 +330,11 @@ Combining real `MalBehavD-V1` (benign & malware), real `Mal-API-2019` (`trojan`,
 - `requirements.txt` uses compatible version ranges; freeze exact versions after
   installing if you need byte-for-byte environment reproduction.
 
-## Known limitations (through Phase 2)
+## Known limitations
 
-- The synthetic families are template-generated and therefore easier to separate
-  than real malware.
-- Only six Windows families; no packers, sandbox evasion, or concept drift yet.
+- The synthetic portion is template-generated and therefore easier to separate
+  than real-world malware; `MalBehavD-V1` and `Mal-API-2019` lack file/registry/network IOCs.
+- Scoped to six Windows families (`benign`, `ransomware`, `trojan`, `backdoor`, `worm`, `spyware`); no packers, sandbox evasion, or concept drift modeling.
 - Optional metadata such as `sandbox_score` is deliberately excluded from features
   to avoid label leakage.
 - Raw Cuckoo reports vary by version; the parser covers common Cuckoo 2.x/CAPE

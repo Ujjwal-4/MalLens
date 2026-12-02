@@ -157,10 +157,15 @@ def main() -> int:
     real_df = pd.DataFrame(real_rows)
 
     # 3. Combine with synthetic dataset (which provides ransomware + IOCs)
+    if not config.SYNTHETIC_CSV_PATH.exists():
+        from src.generate_synthetic import generate_dataset, write_synthetic_outputs
+
+        LOGGER.info("Synthetic CSV missing; generating synthetic dataset first ...")
+        write_synthetic_outputs(generate_dataset(seed=config.RANDOM_SEED))
     syn_df = pd.read_csv(config.SYNTHETIC_CSV_PATH)
     combined = pd.concat([syn_df, real_df], ignore_index=True)
     combined = combined.drop_duplicates(subset=["sample_id"], keep="first").reset_index(drop=True)
-    combined = combined.fillna("")
+    combined = combined.astype(object).fillna("")
 
     out_path = config.RAW_DIR / "hybrid_dataset.csv"
     combined.to_csv(out_path, index=False, quoting=csv.QUOTE_MINIMAL)
