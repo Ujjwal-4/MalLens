@@ -1,0 +1,825 @@
+{
+  "info": {
+    "id": 1,
+    "score": 0.81,
+    "malscore": 0.81,
+    "duration": 97,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-ben-0276.exe",
+      "sha256": "a2dfe96923b4ea6396619acd2c93c5243e17edf19341095102dcc7e6cfff0323",
+      "size": 3994054
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1001,
+        "process_name": "syn-ben-0276.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 1.258,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 2.464,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 3.279,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 4.545,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 5.874,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 5.95,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 7.514,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\mail\\Settings"
+            }
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 9.506,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 10.549,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\Documents\\report_4.docx"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 10.817,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Roaming\\tailspin\\config_5.json"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 12.607,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\tailspin\\logs\\session_6.log"
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 13.878,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 14.654,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 16.105,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\adventure\\logs\\session_9.log"
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 17.976,
+            "arguments": {
+              "HostName": "www.cloud.example",
+              "IpAddress": "192.0.2.224",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 19.134,
+            "arguments": {
+              "HostName": "update.contoso.example",
+              "IpAddress": "192.0.2.224",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 19.221,
+            "arguments": {
+              "HostName": "www.portal.example",
+              "IpAddress": "192.0.2.224",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 19.546,
+            "arguments": {
+              "HostName": "fonts.update.invalid",
+              "IpAddress": "192.0.2.224",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 21.136,
+            "arguments": {}
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 21.264,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 22.975,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 23.792,
+            "arguments": {}
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 23.906,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 24.152,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 25.839,
+            "arguments": {}
+          },
+          {
+            "api": "OleInitialize",
+            "category": "system",
+            "timestamp": 27.019,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 28.766,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\files\\RecentFiles"
+            }
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 30.143,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\northwind\\backup\\InstallPath"
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 31.839,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 32.368,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 32.525,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 33.686,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\AppData\\Roaming\\fabrikam\\config_11.json"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 33.858,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\Documents\\notes_1.txt"
+            }
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 34.252,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 35.795,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\AppData\\Local\\northwind\\cache_3.dat"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 36.862,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 38.634,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 39.74,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\Documents\\report_1.docx"
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 40.998,
+            "arguments": {
+              "HostName": "update.contoso.example.4",
+              "IpAddress": "192.0.2.224",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 41.876,
+            "arguments": {
+              "HostName": "www.cloud.example",
+              "IpAddress": "192.0.2.224",
+              "Port": 443
+            }
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 43.26,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 43.872,
+            "arguments": {
+              "HostName": "www.portal.example",
+              "IpAddress": "192.0.2.224",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 44.658,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 46.649,
+            "arguments": {}
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 47.098,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 48.225,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 49.302,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 51.152,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tailspin6"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 52.012,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 52.353,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 54.128,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 54.742,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\northwind\\backup\\InstallPath"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 56.184,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 57.733,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 58.025,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\mail\\Settings"
+            }
+          },
+          {
+            "api": "OleInitialize",
+            "category": "system",
+            "timestamp": 59.873,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 60.075,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowPos",
+            "category": "system",
+            "timestamp": 61.856,
+            "arguments": {}
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 63.529,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 64.761,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 65.641,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 66.518,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 66.739,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\files\\RecentFiles"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 67.964,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 68.116,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 68.631,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\Downloads\\setup_2.msi"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 69.235,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 69.535,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 71.193,
+            "arguments": {
+              "HostName": "update.contoso.example.4",
+              "IpAddress": "192.0.2.224",
+              "Port": 80
+            }
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 72.071,
+            "arguments": {}
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 72.452,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 73.557,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 74.129,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "DnsQuery_W",
+            "category": "network",
+            "timestamp": 75.1,
+            "arguments": {
+              "HostName": "update.contoso.example.4",
+              "IpAddress": "192.0.2.224",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 77.041,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 77.516,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 77.878,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\contoso\\backup\\Settings"
+            }
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 79.744,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 81.676,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 83.207,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 84.858,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowPos",
+            "category": "system",
+            "timestamp": 86.28,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 87.623,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\AppData\\Local\\northwind\\cache_3.dat"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 89.15,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\Pictures\\screenshot_4.png"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 89.496,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\contoso\\logs\\app_5.log"
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 90.566,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 91.135,
+            "arguments": {}
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 92.052,
+            "arguments": {
+              "HostName": "fonts.update.invalid",
+              "IpAddress": "192.0.2.224",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 92.316,
+            "arguments": {}
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 93.364,
+            "arguments": {}
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 94.734,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 96.091,
+            "arguments": {
+              "HostName": "www.portal.example",
+              "IpAddress": "192.0.2.224",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 97.735,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 98.2,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 99.699,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 99.952,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\hr\\Documents\\notes_1.txt",
+        "C:\\Users\\bob\\Downloads\\setup_2.msi",
+        "C:\\Users\\public\\AppData\\Local\\northwind\\cache_3.dat",
+        "C:\\Users\\dave\\Pictures\\screenshot_4.png",
+        "C:\\ProgramData\\contoso\\logs\\app_5.log",
+        "C:\\Users\\alice\\Documents\\report_1.docx",
+        "C:\\Users\\erin\\AppData\\Roaming\\northwind\\config_2.json",
+        "C:\\ProgramData\\northwind\\logs\\session_3.log",
+        "C:\\Users\\hr\\Documents\\report_4.docx",
+        "C:\\Users\\alice\\AppData\\Roaming\\tailspin\\config_5.json",
+        "C:\\ProgramData\\tailspin\\logs\\session_6.log",
+        "C:\\Users\\erin\\Documents\\report_7.docx",
+        "C:\\Users\\hr\\AppData\\Roaming\\fabrikam\\config_8.json",
+        "C:\\ProgramData\\adventure\\logs\\session_9.log",
+        "C:\\Users\\carol\\Documents\\report_10.docx",
+        "C:\\Users\\dave\\AppData\\Roaming\\fabrikam\\config_11.json"
+      ],
+      "keys": [
+        "HKCU\\Software\\northwind\\mail\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2",
+        "HKCU\\Software\\northwind\\files\\RecentFiles",
+        "HKLM\\SOFTWARE\\northwind\\backup\\InstallPath",
+        "HKCU\\Software\\contoso\\backup\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tailspin6"
+      ],
+      "mutexes": [
+        "Global\\benign_1"
+      ],
+      "executed_commands": [
+        "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet",
+        "explorer.exe"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "update.contoso.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.224"
+          }
+        ]
+      },
+      {
+        "request": "www.portal.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.224"
+          }
+        ]
+      },
+      {
+        "request": "fonts.update.invalid",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.224"
+          }
+        ]
+      },
+      {
+        "request": "update.contoso.example.4",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.224"
+          }
+        ]
+      },
+      {
+        "request": "www.cloud.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.224"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "update.contoso.example",
+        "uri": "https://update.contoso.example/report",
+        "method": "GET"
+      },
+      {
+        "host": "www.portal.example",
+        "uri": "https://www.portal.example/gate",
+        "method": "GET"
+      },
+      {
+        "host": "fonts.update.invalid",
+        "uri": "https://fonts.update.invalid/download",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.224"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.224:80",
+        "dport": 80
+      },
+      {
+        "dst": "192.0.2.224:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "benign",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

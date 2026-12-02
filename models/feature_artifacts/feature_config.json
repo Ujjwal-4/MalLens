@@ -1,0 +1,92 @@
+{
+  "phase": 2,
+  "seed": 42,
+  "test_size": 0.2,
+  "near_duplicate_threshold": 0.8,
+  "n_features": 1024,
+  "n_dense": 224,
+  "n_bigram": 300,
+  "n_trigram": 500,
+  "use_ngrams": true,
+  "imbalance_strategy": "class_weight",
+  "class_weights": {
+    "benign": 0.5482966796032773,
+    "ransomware": 1.7659722222222223,
+    "trojan": 0.7892613283674736,
+    "backdoor": 1.2689620758483033,
+    "worm": 1.2539447731755424,
+    "spyware": 1.3203530633437175
+  },
+  "label_names": [
+    "benign",
+    "ransomware",
+    "trojan",
+    "backdoor",
+    "worm",
+    "spyware"
+  ],
+  "feature_names_path": "feature_names.json",
+  "matrix_path": "features_all.npz",
+  "meta_path": "features_meta.csv",
+  "deduplication": {
+    "method": "exact normalized sequence + stateless 5-gram hashing cosine",
+    "near_duplicate_threshold": 0.8,
+    "input_samples": 4985,
+    "after_exact_dedup": 4424,
+    "output_samples": 3179,
+    "exact_removed": 561,
+    "exact_duplicate_groups": 214,
+    "near_removed": 1245,
+    "total_removed": 1806,
+    "near_duplicate_pairs": 372007,
+    "near_duplicate_components": 107,
+    "cross_family_near_pairs": 278915,
+    "label_conflicts_exact": 70
+  },
+  "split": {
+    "test_size": 0.2,
+    "seed": 42,
+    "train_samples": 2543,
+    "test_samples": 636,
+    "train_family_counts": {
+      "benign": 773,
+      "trojan": 537,
+      "worm": 338,
+      "backdoor": 334,
+      "spyware": 321,
+      "ransomware": 240
+    },
+    "test_family_counts": {
+      "benign": 193,
+      "trojan": 135,
+      "backdoor": 84,
+      "worm": 84,
+      "spyware": 80,
+      "ransomware": 60
+    },
+    "final_train_samples": 2543,
+    "final_test_samples": 636,
+    "test_excluded_for_leakage": 0
+  },
+  "leakage": {
+    "method": "stateless 5-gram HashingVectorizer cosine",
+    "threshold": 0.8,
+    "train_samples": 2543,
+    "test_samples_before": 636,
+    "test_samples_after": 636,
+    "excluded_test_samples": [],
+    "cross_split_sample_id_overlap": 0,
+    "cross_split_exact_sequence_overlap": 0,
+    "max_cross_split_similarity": 0.7964918613433838,
+    "pairs_at_dedup_threshold": 0,
+    "pairs_at_audit_threshold_0_70": 24
+  },
+  "n_train": 2543,
+  "n_test": 636,
+  "dense_feature_names_file": "dense_feature_names.json",
+  "ngram_feature_names_file": "ngram_feature_names.json",
+  "feature_dictionary_file": "feature_dictionary.csv",
+  "full_csv_file": "features_all.csv.gz",
+  "split_file": "train_test_split.csv",
+  "removed_duplicates_file": "removed_duplicates.csv"
+}

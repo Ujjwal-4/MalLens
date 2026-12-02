@@ -1,0 +1,903 @@
+{
+  "info": {
+    "id": 4,
+    "score": 0.41,
+    "malscore": 0.41,
+    "duration": 90,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-ben-0168.exe",
+      "sha256": "5b43116be5ea13e7ae249d741c9c0aa36a4297333139904e88f73b13fce266ed",
+      "size": 6495899
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1004,
+        "process_name": "syn-ben-0168.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 0.857,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 2.645,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 3.334,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 5.163,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 6.677,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 8.167,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 9.92,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 11.757,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2"
+            }
+          },
+          {
+            "api": "OleInitialize",
+            "category": "system",
+            "timestamp": 12.754,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 14.618,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 15.385,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 17.306,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\tailspin\\logs\\session_6.log"
+            }
+          },
+          {
+            "api": "MessageBoxW",
+            "category": "system",
+            "timestamp": 18.431,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 19.977,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 21.042,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 22.153,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 22.693,
+            "arguments": {
+              "HostName": "www.cloud.example",
+              "IpAddress": "198.51.100.134",
+              "Port": 80
+            }
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 24.019,
+            "arguments": {}
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 25.122,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.124",
+              "Port": 80
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 25.619,
+            "arguments": {
+              "HostName": "www.cloud.example",
+              "IpAddress": "198.51.100.134",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 27.159,
+            "arguments": {
+              "HostName": "fonts.update.invalid",
+              "IpAddress": "203.0.113.212",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 29.122,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.124",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 30.54,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 31.1,
+            "arguments": {
+              "CommandLine": "chrome.exe --type=renderer"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 33.032,
+            "arguments": {
+              "CommandLine": "notepad.exe C:\\Users\\bob\\Documents\\notes_5.txt"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 34.725,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\finance\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 35.091,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 35.742,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 36.365,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\tailspin\\alpha\\Settings"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 36.976,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tailspin6"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 38.207,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 39.099,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2"
+            }
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 40.75,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 42.179,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 42.507,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 42.873,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tailspin6"
+            }
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 44.858,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\fabrikam\\mail\\Settings"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 45.282,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 46.366,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\fabrikam\\logs\\app_5.log"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 47.17,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\Documents\\notes_6.txt"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 48.895,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 49.229,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\AppData\\Roaming\\fabrikam\\config_2.json"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 50.245,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\contoso\\logs\\session_3.log"
+            }
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 50.333,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 50.445,
+            "arguments": {
+              "CommandLine": "notepad.exe C:\\Users\\bob\\Documents\\notes_5.txt"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 52.144,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 53.614,
+            "arguments": {
+              "HostName": "www.cloud.example",
+              "IpAddress": "198.51.100.134",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 54.746,
+            "arguments": {
+              "HostName": "fonts.update.invalid",
+              "IpAddress": "203.0.113.212",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpSendRequest",
+            "category": "network",
+            "timestamp": 54.966,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.124",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 56.101,
+            "arguments": {
+              "HostName": "www.cloud.example",
+              "IpAddress": "198.51.100.134",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 57.106,
+            "arguments": {
+              "HostName": "fonts.update.invalid",
+              "IpAddress": "203.0.113.212",
+              "Port": 80
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 58.961,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 60.301,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 61.899,
+            "arguments": {
+              "CommandLine": "chrome.exe --type=renderer"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 62.66,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 63.035,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 64.176,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\cloud\\RecentFiles"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 65.671,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 66.701,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\tailspin\\alpha\\Settings"
+            }
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 67.981,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 69.28,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 70.686,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 72.468,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\tailspin\\logs\\session_6.log"
+            }
+          },
+          {
+            "api": "BitBlt",
+            "category": "ui",
+            "timestamp": 73.401,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 73.598,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 74.323,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tailspin6"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 74.402,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\Documents\\report_10.docx"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 75.616,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 76.791,
+            "arguments": {
+              "HostName": "fonts.update.invalid",
+              "IpAddress": "203.0.113.212",
+              "Port": 80
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 76.884,
+            "arguments": {
+              "CommandLine": "notepad.exe C:\\Users\\bob\\Documents\\notes_5.txt"
+            }
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 78.114,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 78.387,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 79.883,
+            "arguments": {}
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 80.952,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 81.121,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 81.778,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\tailspin\\portal\\InstallPath"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 82.456,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 83.099,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 83.548,
+            "arguments": {}
+          },
+          {
+            "api": "OleInitialize",
+            "category": "system",
+            "timestamp": 84.956,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 85.329,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\cloud\\RecentFiles"
+            }
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 87.15,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 87.908,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 89.322,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\Documents\\report_10.docx"
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 89.502,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 90.183,
+            "arguments": {
+              "FileName": "C:\\Users\\finance\\Documents\\notes_1.txt"
+            }
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 91.601,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\cloud\\RecentFiles"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 91.926,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpSendRequest",
+            "category": "network",
+            "timestamp": 93.782,
+            "arguments": {
+              "HostName": "www.cloud.example",
+              "IpAddress": "198.51.100.134",
+              "Port": 80
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 95.304,
+            "arguments": {
+              "HostName": "fonts.update.invalid",
+              "IpAddress": "203.0.113.212",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 96.377,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.124",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 96.631,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 97.28,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 98.074,
+            "arguments": {
+              "CommandLine": "chrome.exe --type=renderer"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 98.459,
+            "arguments": {
+              "CommandLine": "notepad.exe C:\\Users\\bob\\Documents\\notes_5.txt"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 100.103,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\finance\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 101.822,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 102.004,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 102.424,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 103.654,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\tailspin\\portal\\InstallPath"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 104.2,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 104.485,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\finance\\Documents\\notes_1.txt",
+        "C:\\Users\\carol\\Downloads\\setup_2.msi",
+        "C:\\Users\\dave\\AppData\\Local\\adventure\\cache_3.dat",
+        "C:\\Users\\finance\\Pictures\\screenshot_4.png",
+        "C:\\ProgramData\\fabrikam\\logs\\app_5.log",
+        "C:\\Users\\dave\\Documents\\notes_6.txt",
+        "C:\\Users\\public\\Documents\\report_1.docx",
+        "C:\\Users\\carol\\AppData\\Roaming\\fabrikam\\config_2.json",
+        "C:\\ProgramData\\contoso\\logs\\session_3.log",
+        "C:\\Users\\bob\\Documents\\report_4.docx",
+        "C:\\Users\\public\\AppData\\Roaming\\tailspin\\config_5.json",
+        "C:\\ProgramData\\tailspin\\logs\\session_6.log",
+        "C:\\Users\\hr\\Documents\\report_7.docx",
+        "C:\\Users\\alice\\AppData\\Roaming\\tailspin\\config_8.json",
+        "C:\\ProgramData\\contoso\\logs\\session_9.log",
+        "C:\\Users\\carol\\Documents\\report_10.docx",
+        "C:\\Users\\hr\\AppData\\Roaming\\fabrikam\\config_11.json"
+      ],
+      "keys": [
+        "HKCU\\Software\\fabrikam\\mail\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2",
+        "HKCU\\Software\\adventure\\cloud\\RecentFiles",
+        "HKLM\\SOFTWARE\\tailspin\\portal\\InstallPath",
+        "HKCU\\Software\\tailspin\\alpha\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tailspin6"
+      ],
+      "mutexes": [
+        "Global\\benign_4"
+      ],
+      "executed_commands": [
+        "msiexec.exe /i C:\\Users\\finance\\Downloads\\setup_1.msi /quiet",
+        "explorer.exe",
+        "OfficeClickToRun.exe /update",
+        "chrome.exe --type=renderer",
+        "notepad.exe C:\\Users\\bob\\Documents\\notes_5.txt"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "update.northwind.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.124"
+          },
+          {
+            "data": "198.51.100.134"
+          }
+        ]
+      },
+      {
+        "request": "www.cloud.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.124"
+          },
+          {
+            "data": "198.51.100.134"
+          }
+        ]
+      },
+      {
+        "request": "fonts.update.invalid",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.124"
+          },
+          {
+            "data": "198.51.100.134"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "update.northwind.example",
+        "uri": "https://update.northwind.example/download",
+        "method": "GET"
+      },
+      {
+        "host": "www.cloud.example",
+        "uri": "https://www.cloud.example/update",
+        "method": "GET"
+      },
+      {
+        "host": "fonts.update.invalid",
+        "uri": "https://fonts.update.invalid/update",
+        "method": "GET"
+      },
+      {
+        "host": "update.contoso.example",
+        "uri": "update.contoso.example",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.124",
+      "198.51.100.134",
+      "203.0.113.212"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.124:80",
+        "dport": 80
+      },
+      {
+        "dst": "198.51.100.134:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "benign",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

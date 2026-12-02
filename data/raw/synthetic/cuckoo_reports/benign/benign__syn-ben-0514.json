@@ -1,0 +1,547 @@
+{
+  "info": {
+    "id": 6,
+    "score": 0.97,
+    "malscore": 0.97,
+    "duration": 118,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-ben-0514.exe",
+      "sha256": "d67b3e6d0d2ed4a96e9cc5f133b4620639af891a2c3b1baca637352cef8e21ba",
+      "size": 9123072
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1006,
+        "process_name": "syn-ben-0514.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 0.718,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 2.154,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 3.906,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 5.194,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 6.03,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 6.805,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 7.83,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 8.655,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 9.527,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\contoso\\alpha\\InstallPath"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 10.109,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\adventure\\logs\\session_3.log"
+            }
+          },
+          {
+            "api": "MessageBoxW",
+            "category": "system",
+            "timestamp": 11.823,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 13.59,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 15.536,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\fabrikam\\logs\\session_6.log"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 16.146,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 17.15,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\AppData\\Roaming\\adventure\\config_8.json"
+            }
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 17.258,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\fabrikam\\portal\\Settings"
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 17.608,
+            "arguments": {
+              "HostName": "update.contoso.example",
+              "IpAddress": "192.0.2.249",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 18.729,
+            "arguments": {
+              "HostName": "www.files.example",
+              "IpAddress": "192.0.2.249",
+              "Port": 443
+            }
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 19.588,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 20.85,
+            "arguments": {
+              "HostName": "www.files.example",
+              "IpAddress": "192.0.2.249",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 21.604,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 23.008,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 23.086,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 24.458,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 26.001,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 27.333,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 28.122,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 29.991,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 31.631,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 31.685,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\portal\\Settings"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 31.751,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 32.664,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 32.854,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 33.192,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 34.285,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\Documents\\notes_1.txt"
+            }
+          },
+          {
+            "api": "BitBlt",
+            "category": "ui",
+            "timestamp": 35.946,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 36.937,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 37.708,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\Pictures\\screenshot_4.png"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 38.302,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\tailspin\\logs\\app_5.log"
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 38.883,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 39.148,
+            "arguments": {}
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 40.033,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 40.486,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 40.797,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 42.036,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 43.811,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 44.459,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 45.685,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 47.043,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\contoso\\alpha\\InstallPath"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 48.025,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\portal\\Settings"
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 48.587,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 49.912,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 51.493,
+            "arguments": {}
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 52.847,
+            "arguments": {}
+          },
+          {
+            "api": "ReleaseDC",
+            "category": "ui",
+            "timestamp": 53.93,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 55.467,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\tailspin\\logs\\app_5.log"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 55.907,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 57.39,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 59.152,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 59.26,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\bob\\Documents\\notes_1.txt",
+        "C:\\Users\\bob\\Downloads\\setup_2.msi",
+        "C:\\Users\\finance\\AppData\\Local\\fabrikam\\cache_3.dat",
+        "C:\\Users\\carol\\Pictures\\screenshot_4.png",
+        "C:\\ProgramData\\tailspin\\logs\\app_5.log",
+        "C:\\Users\\erin\\Documents\\notes_6.txt",
+        "C:\\Users\\public\\Downloads\\setup_7.msi",
+        "C:\\Users\\finance\\Documents\\report_1.docx",
+        "C:\\Users\\finance\\AppData\\Roaming\\contoso\\config_2.json",
+        "C:\\ProgramData\\adventure\\logs\\session_3.log",
+        "C:\\Users\\hr\\Documents\\report_4.docx",
+        "C:\\Users\\dave\\AppData\\Roaming\\northwind\\config_5.json",
+        "C:\\ProgramData\\fabrikam\\logs\\session_6.log",
+        "C:\\Users\\dave\\Documents\\report_7.docx",
+        "C:\\Users\\public\\AppData\\Roaming\\adventure\\config_8.json",
+        "C:\\ProgramData\\adventure\\logs\\session_9.log",
+        "C:\\Users\\public\\Documents\\report_10.docx"
+      ],
+      "keys": [
+        "HKCU\\Software\\fabrikam\\portal\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2",
+        "HKCU\\Software\\adventure\\update\\RecentFiles",
+        "HKLM\\SOFTWARE\\contoso\\alpha\\InstallPath",
+        "HKCU\\Software\\adventure\\portal\\Settings"
+      ],
+      "mutexes": [
+        "Global\\benign_6"
+      ],
+      "executed_commands": [
+        "msiexec.exe /i C:\\Users\\bob\\Downloads\\setup_1.msi /quiet"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "update.contoso.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.249"
+          }
+        ]
+      },
+      {
+        "request": "www.files.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.249"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "update.contoso.example",
+        "uri": "https://update.contoso.example/download",
+        "method": "GET"
+      },
+      {
+        "host": "www.files.example",
+        "uri": "https://www.files.example/update",
+        "method": "GET"
+      },
+      {
+        "host": "update.adventure.example",
+        "uri": "update.adventure.example",
+        "method": "GET"
+      },
+      {
+        "host": "www.auth.example",
+        "uri": "www.auth.example",
+        "method": "GET"
+      },
+      {
+        "host": "fonts.mail.invalid",
+        "uri": "fonts.mail.invalid",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.249"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.249:80",
+        "dport": 80
+      },
+      {
+        "dst": "192.0.2.249:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "benign",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "info": {
+    "id": 47,
+    "score": 8.48,
+    "malscore": 8.48,
+    "duration": 161,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-wor-0005.exe",
+      "sha256": "9bf3cbac8ccdd548176ee51b30bd6887baa5e243c000d526cead9ead77bc041e",
+      "size": 270433
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1047,
+        "process_name": "syn-wor-0005.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 2.157,
+            "arguments": {}
+          },
+          {
+            "api": "SetFileAttributesW",
+            "category": "file",
+            "timestamp": 3.468,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 4.922,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 5.369,
+            "arguments": {}
+          },
+          {
+            "api": "GetLastError",
+            "category": "system",
+            "timestamp": 5.692,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 6.048,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 6.329,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 7.232,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 9.177,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 9.369,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 11.044,
+            "arguments": {}
+          },
+          {
+            "api": "GetLogicalDrives",
+            "category": "system",
+            "timestamp": 12.119,
+            "arguments": {}
+          },
+          {
+            "api": "GetFileAttributesW",
+            "category": "system",
+            "timestamp": 13.222,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 14.282,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 14.749,
+            "arguments": {}
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 16.226,
+            "arguments": {}
+          },
+          {
+            "api": "NetShareEnum",
+            "category": "network",
+            "timestamp": 17.3,
+            "arguments": {}
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 17.357,
+            "arguments": {}
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 18.601,
+            "arguments": {}
+          },
+          {
+            "api": "NetShareEnum",
+            "category": "network",
+            "timestamp": 19.041,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 19.635,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 20.893,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 22.204,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 23.471,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 23.586,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 24.365,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 26.039,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 26.885,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 28.172,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 29.231,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 29.42,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 29.645,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 30.084,
+            "arguments": {}
+          },
+          {
+            "api": "GetLogicalDrives",
+            "category": "system",
+            "timestamp": 30.501,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpConnect",
+            "category": "network",
+            "timestamp": 31.594,
+            "arguments": {}
+          },
+          {
+            "api": "SetFileAttributesW",
+            "category": "file",
+            "timestamp": 31.958,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 33.534,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 35.177,
+            "arguments": {}
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 35.383,
+            "arguments": {}
+          },
+          {
+            "api": "WNetAddConnection2W",
+            "category": "network",
+            "timestamp": 35.979,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 36.382,
+            "arguments": {}
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 37.536,
+            "arguments": {}
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 38.702,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 39.871,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 40.227,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 41.948,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 42.538,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 42.671,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 43.065,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 43.294,
+            "arguments": {}
+          },
+          {
+            "api": "GetLogicalDrives",
+            "category": "system",
+            "timestamp": 44.743,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 44.974,
+            "arguments": {}
+          },
+          {
+            "api": "GetFileAttributesW",
+            "category": "system",
+            "timestamp": 46.403,
+            "arguments": {}
+          },
+          {
+            "api": "GetLogicalDrives",
+            "category": "system",
+            "timestamp": 48.263,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 50.151,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 50.218,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 51.432,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 52.45,
+            "arguments": {}
+          },
+          {
+            "api": "MoveFileWithProgressW",
+            "category": "file",
+            "timestamp": 54.211,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 56.147,
+            "arguments": {}
+          },
+          {
+            "api": "SetFileAttributesW",
+            "category": "file",
+            "timestamp": 57.911,
+            "arguments": {}
+          },
+          {
+            "api": "NetShareEnum",
+            "category": "network",
+            "timestamp": 59.176,
+            "arguments": {}
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 60.516,
+            "arguments": {}
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 61.697,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 63.433,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 64.508,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 65.445,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 66.936,
+            "arguments": {}
+          },
+          {
+            "api": "GetFileAttributesW",
+            "category": "system",
+            "timestamp": 68.377,
+            "arguments": {}
+          },
+          {
+            "api": "GetDriveTypeW",
+            "category": "system",
+            "timestamp": 69.862,
+            "arguments": {}
+          },
+          {
+            "api": "GetLogicalDrives",
+            "category": "system",
+            "timestamp": 70.612,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 71.849,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 72.417,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 73.134,
+            "arguments": {}
+          },
+          {
+            "api": "gethostbyname",
+            "category": "network",
+            "timestamp": 73.42,
+            "arguments": {}
+          },
+          {
+            "api": "NetShareEnum",
+            "category": "network",
+            "timestamp": 74.085,
+            "arguments": {}
+          },
+          {
+            "api": "GetAdaptersInfo",
+            "category": "system",
+            "timestamp": 76.015,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 76.637,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 77.839,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 78.556,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 79.795,
+            "arguments": {}
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 80.67,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 82.187,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 82.682,
+            "arguments": {}
+          },
+          {
+            "api": "GetLogicalDrives",
+            "category": "system",
+            "timestamp": 83.739,
+            "arguments": {}
+          },
+          {
+            "api": "GetDriveTypeW",
+            "category": "system",
+            "timestamp": 84.423,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 85.406,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 87.146,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 87.999,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 89.038,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 90.424,
+            "arguments": {}
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 92.17,
+            "arguments": {}
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 93.448,
+            "arguments": {}
+          },
+          {
+            "api": "NetShareEnum",
+            "category": "network",
+            "timestamp": 94.689,
+            "arguments": {}
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 95.325,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 96.837,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 98.553,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 99.843,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 101.031,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 102.058,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 103.497,
+            "arguments": {}
+          },
+          {
+            "api": "GetFileAttributesW",
+            "category": "system",
+            "timestamp": 104.926,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 106.858,
+            "arguments": {}
+          },
+          {
+            "api": "GetLogicalDrives",
+            "category": "system",
+            "timestamp": 107.697,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 109.174,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 109.988,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 111.923,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 113.263,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 114.098,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 114.898,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 115.715,
+            "arguments": {}
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 116.928,
+            "arguments": {}
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 117.178,
+            "arguments": {}
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 119.015,
+            "arguments": {}
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 120.601,
+            "arguments": {}
+          },
+          {
+            "api": "WNetAddConnection2W",
+            "category": "network",
+            "timestamp": 121.187,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 122.751,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 123.808,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 124.933,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 126.496,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 128.468,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 129.533,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 129.646,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 131.097,
+            "arguments": {}
+          },
+          {
+            "api": "GetFileAttributesW",
+            "category": "system",
+            "timestamp": 131.981,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 132.551,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 133.5,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [],
+      "keys": [],
+      "mutexes": [
+        "Global\\worm_47"
+      ],
+      "executed_commands": []
+    }
+  },
+  "network": {},
+  "metadata": {
+    "synthetic": true,
+    "family": "worm",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

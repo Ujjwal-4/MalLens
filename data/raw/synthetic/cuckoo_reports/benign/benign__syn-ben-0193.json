@@ -1,0 +1,637 @@
+{
+  "info": {
+    "id": 9,
+    "score": 1.03,
+    "malscore": 1.03,
+    "duration": 147,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-ben-0193.exe",
+      "sha256": "125da176a553d3db701e978836df635a60c9745d1b79361a8ec8a68fb242c4ed",
+      "size": 3594410
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1009,
+        "process_name": "syn-ben-0193.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 1.889,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 1.978,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 2.545,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 2.841,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 3.212,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 4.404,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 4.816,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 5.723,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "SHGetFolderPathW",
+            "category": "system",
+            "timestamp": 5.79,
+            "arguments": {}
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 6.11,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 7.078,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 8.333,
+            "arguments": {
+              "FileName": "C:\\Users\\erin\\Downloads\\setup_12.msi"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 9.299,
+            "arguments": {}
+          },
+          {
+            "api": "MessageBoxW",
+            "category": "system",
+            "timestamp": 10.888,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 11.19,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 13.119,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\tailspin\\logs\\session_3.log"
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 13.496,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 15.217,
+            "arguments": {
+              "HostName": "www.mail.example",
+              "IpAddress": "198.51.100.121",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 17.211,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpSendRequest",
+            "category": "network",
+            "timestamp": 18.041,
+            "arguments": {
+              "HostName": "update.fabrikam.example",
+              "IpAddress": "198.51.100.121",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 19.477,
+            "arguments": {
+              "HostName": "update.contoso.example",
+              "IpAddress": "192.0.2.141",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 20.418,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 21.08,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 21.278,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 22.565,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\alpha\\Settings"
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 23.261,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 23.895,
+            "arguments": {}
+          },
+          {
+            "api": "OleInitialize",
+            "category": "system",
+            "timestamp": 24.148,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 25.012,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\alpha\\Settings"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 26.594,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 27.123,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 28.187,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\AppData\\Local\\tailspin\\cache_13.dat"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 29.366,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\finance\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 29.522,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 30.445,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 32.012,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\Documents\\report_4.docx"
+            }
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 32.282,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 32.473,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 33.084,
+            "arguments": {
+              "HostName": "fonts.sync.invalid",
+              "IpAddress": "192.0.2.141",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 33.328,
+            "arguments": {
+              "HostName": "update.fabrikam.example",
+              "IpAddress": "198.51.100.121",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 33.516,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 33.69,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 33.995,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 35.819,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 37.566,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\finance\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 39.317,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 39.714,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\alpha\\Settings"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 40.52,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 41.48,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\alpha\\Settings"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 42.746,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 42.955,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 44.672,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 45.548,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 46.982,
+            "arguments": {}
+          },
+          {
+            "api": "OleInitialize",
+            "category": "system",
+            "timestamp": 48.313,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 48.683,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 50.549,
+            "arguments": {}
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 51.526,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 52.528,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\Downloads\\setup_2.msi"
+            }
+          },
+          {
+            "api": "SetWindowPos",
+            "category": "system",
+            "timestamp": 54.48,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 54.825,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 55.7,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+            }
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 56.347,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\alpha\\Settings"
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 57.733,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 57.83,
+            "arguments": {}
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 58.777,
+            "arguments": {
+              "HostName": "www.mail.example",
+              "IpAddress": "198.51.100.121",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 60.021,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 61.788,
+            "arguments": {
+              "HostName": "update.fabrikam.example",
+              "IpAddress": "198.51.100.121",
+              "Port": 443
+            }
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 63.505,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 63.731,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 64.164,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\carol\\Documents\\notes_1.txt",
+        "C:\\Users\\alice\\Downloads\\setup_2.msi",
+        "C:\\Users\\dave\\AppData\\Local\\northwind\\cache_3.dat",
+        "C:\\Users\\hr\\Pictures\\screenshot_4.png",
+        "C:\\ProgramData\\fabrikam\\logs\\app_5.log",
+        "C:\\Users\\bob\\Documents\\notes_6.txt",
+        "C:\\Users\\carol\\Downloads\\setup_7.msi",
+        "C:\\Users\\erin\\AppData\\Local\\adventure\\cache_8.dat",
+        "C:\\Users\\dave\\Pictures\\screenshot_9.png",
+        "C:\\ProgramData\\fabrikam\\logs\\app_10.log",
+        "C:\\Users\\finance\\Documents\\notes_11.txt",
+        "C:\\Users\\erin\\Downloads\\setup_12.msi",
+        "C:\\Users\\hr\\AppData\\Local\\tailspin\\cache_13.dat",
+        "C:\\Users\\hr\\Documents\\report_1.docx",
+        "C:\\Users\\public\\AppData\\Roaming\\adventure\\config_2.json",
+        "C:\\ProgramData\\tailspin\\logs\\session_3.log",
+        "C:\\Users\\alice\\Documents\\report_4.docx"
+      ],
+      "keys": [
+        "HKCU\\Software\\northwind\\alpha\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\fabrikam2"
+      ],
+      "mutexes": [
+        "Global\\benign_9"
+      ],
+      "executed_commands": [
+        "msiexec.exe /i C:\\Users\\finance\\Downloads\\setup_1.msi /quiet",
+        "explorer.exe"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "update.contoso.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.141"
+          },
+          {
+            "data": "198.51.100.121"
+          }
+        ]
+      },
+      {
+        "request": "www.mail.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.141"
+          },
+          {
+            "data": "198.51.100.121"
+          }
+        ]
+      },
+      {
+        "request": "fonts.sync.invalid",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.141"
+          },
+          {
+            "data": "198.51.100.121"
+          }
+        ]
+      },
+      {
+        "request": "update.fabrikam.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.141"
+          },
+          {
+            "data": "198.51.100.121"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "update.contoso.example",
+        "uri": "https://update.contoso.example/update",
+        "method": "GET"
+      },
+      {
+        "host": "www.mail.example",
+        "uri": "https://www.mail.example/report",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.141",
+      "198.51.100.121"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.141:80",
+        "dport": 80
+      },
+      {
+        "dst": "198.51.100.121:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "benign",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

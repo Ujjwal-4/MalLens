@@ -16,15 +16,20 @@ htmlcov/
 # Generated data (the synthetic set is reproducible from the generator)
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/feature_dictionary.csv
 data/raw/synthetic/*
 !data/raw/synthetic/.gitkeep
+!data/raw/synthetic/cuckoo_reports/
 data/raw/mal_api_2019/
 data/raw/MalBehavD-V1-dataset.csv
 data/raw/hybrid_dataset.csv
 
-# Model binaries
+# Model binaries (keep best_model + feature_artifacts for out-of-the-box Streamlit demo)
 models/*
 !models/.gitkeep
+!models/best_model.joblib
+!models/feature_artifacts/
+!models/feature_artifacts/*
 
 # OS
 .DS_Store

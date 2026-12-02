@@ -1,0 +1,1096 @@
+{
+  "info": {
+    "id": 55,
+    "score": 8.26,
+    "malscore": 8.26,
+    "duration": 146,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-spy-0251.exe",
+      "sha256": "311c600356d24c4a64bc86adebafa40cea8395443d0c482d9f5c981c625fb48e",
+      "size": 1368198
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1055,
+        "process_name": "syn-spy-0251.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 1.506,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 2.126,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 2.397,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 3.038,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 4.808,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 5.332,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 6.395,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 7.252,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\beta\\keylog_8.dat"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 9.211,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\AppData\\Roaming\\portal\\clip_9.txt"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 9.392,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Local\\Temp\\cap_10.png"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 10.21,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Roaming\\sync\\settings_1.ini"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 11.048,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\AppData\\Local\\backup\\cache_2.db"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 11.871,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\AppData\\Roaming\\auth\\settings_3.ini"
+            }
+          },
+          {
+            "api": "GetWindowTextW",
+            "category": "system",
+            "timestamp": 11.968,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 12.78,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 14.179,
+            "arguments": {}
+          },
+          {
+            "api": "GetWindowTextW",
+            "category": "system",
+            "timestamp": 15.143,
+            "arguments": {}
+          },
+          {
+            "api": "GetKeyboardState",
+            "category": "process",
+            "timestamp": 15.302,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 16.86,
+            "arguments": {}
+          },
+          {
+            "api": "OpenClipboard",
+            "category": "ui",
+            "timestamp": 17.891,
+            "arguments": {}
+          },
+          {
+            "api": "OpenClipboard",
+            "category": "ui",
+            "timestamp": 18.085,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 19.42,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 20.762,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 21.455,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 23.094,
+            "arguments": {}
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 23.401,
+            "arguments": {
+              "HostName": "telemetry-5.portal.example",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 25.027,
+            "arguments": {
+              "HostName": "img-6.beta.test",
+              "IpAddress": "192.0.2.140",
+              "Port": 443
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 26.269,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\sync\\capture_3"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 26.551,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 28.535,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Roaming\\sync\\settings_1.ini"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 30.352,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\beta_monitor"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 32.078,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\beta_2"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 32.256,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\sync\\capture_3"
+            }
+          },
+          {
+            "api": "GetWindowTextW",
+            "category": "system",
+            "timestamp": 32.4,
+            "arguments": {}
+          },
+          {
+            "api": "GetForegroundWindow",
+            "category": "system",
+            "timestamp": 33.782,
+            "arguments": {}
+          },
+          {
+            "api": "MapVirtualKeyW",
+            "category": "system",
+            "timestamp": 34.319,
+            "arguments": {}
+          },
+          {
+            "api": "GetAsyncKeyState",
+            "category": "process",
+            "timestamp": 35.806,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 35.899,
+            "arguments": {}
+          },
+          {
+            "api": "CreateCompatibleBitmap",
+            "category": "ui",
+            "timestamp": 36.466,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 36.62,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 38.246,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 38.845,
+            "arguments": {
+              "HostName": "telemetry-7.sync.example",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 39.579,
+            "arguments": {
+              "HostName": "telemetry-1.mail.example",
+              "IpAddress": "192.0.2.140",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 40.987,
+            "arguments": {
+              "HostName": "img-2.beta.test",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 41.217,
+            "arguments": {}
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 43.153,
+            "arguments": {
+              "HostName": "img-4.mail.test",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 43.497,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 44.977,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\sync\\capture_3"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 46.387,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\files_monitor"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 48.065,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 49.307,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\AppData\\Roaming\\auth\\settings_3.ini"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 50.354,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\beta_2"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 51.844,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\AppData\\Roaming\\sync\\settings_5.ini"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 52.665,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\files_monitor"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 54.238,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\AppData\\Roaming\\cloud\\settings_7.ini"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 55.414,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\beta_monitor"
+            }
+          },
+          {
+            "api": "GetAsyncKeyState",
+            "category": "process",
+            "timestamp": 56.703,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 57.003,
+            "arguments": {}
+          },
+          {
+            "api": "GetKeyState",
+            "category": "process",
+            "timestamp": 58.446,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 59.179,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 60.806,
+            "arguments": {}
+          },
+          {
+            "api": "OpenClipboard",
+            "category": "ui",
+            "timestamp": 62.145,
+            "arguments": {}
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 62.941,
+            "arguments": {}
+          },
+          {
+            "api": "OpenClipboard",
+            "category": "ui",
+            "timestamp": 63.939,
+            "arguments": {}
+          },
+          {
+            "api": "ReleaseDC",
+            "category": "ui",
+            "timestamp": 64.369,
+            "arguments": {}
+          },
+          {
+            "api": "CloseClipboard",
+            "category": "ui",
+            "timestamp": 65.697,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 66.08,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 68.076,
+            "arguments": {}
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 68.446,
+            "arguments": {
+              "HostName": "img-6.beta.test",
+              "IpAddress": "192.0.2.140",
+              "Port": 443
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 68.581,
+            "arguments": {
+              "HostName": "telemetry-7.sync.example",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 69.578,
+            "arguments": {
+              "HostName": "telemetry-1.mail.example",
+              "IpAddress": "192.0.2.140",
+              "Port": 443
+            }
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 70.281,
+            "arguments": {
+              "HostName": "img-2.beta.test",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 72.135,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\sync\\capture_3"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 72.846,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 73.545,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\portal_5"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 74.179,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\AppData\\Roaming\\sync\\settings_9.ini"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 75.394,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\AppData\\Local\\Temp\\cap_1.png"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 75.752,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\auth\\keylog_2.dat"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 76.315,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Roaming\\cloud\\clip_3.txt"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 76.578,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\portal_5"
+            }
+          },
+          {
+            "api": "OpenClipboard",
+            "category": "ui",
+            "timestamp": 77.599,
+            "arguments": {}
+          },
+          {
+            "api": "GetKeyboardState",
+            "category": "process",
+            "timestamp": 78.649,
+            "arguments": {}
+          },
+          {
+            "api": "GetKeyState",
+            "category": "process",
+            "timestamp": 80.345,
+            "arguments": {}
+          },
+          {
+            "api": "GetAsyncKeyState",
+            "category": "process",
+            "timestamp": 82.208,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 82.782,
+            "arguments": {}
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 82.919,
+            "arguments": {}
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 84.287,
+            "arguments": {}
+          },
+          {
+            "api": "BitBlt",
+            "category": "ui",
+            "timestamp": 85.199,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 86.791,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 88.446,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 88.891,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 89.73,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 91.184,
+            "arguments": {}
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 92.234,
+            "arguments": {}
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 94.209,
+            "arguments": {
+              "HostName": "img-4.mail.test",
+              "IpAddress": "192.0.2.140",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 94.821,
+            "arguments": {
+              "HostName": "telemetry-5.portal.example",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 96.485,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\beta_2"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 97.225,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 98.549,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\files_monitor"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 100.302,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 100.424,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\beta_monitor"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 101.803,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 101.87,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\beta\\keylog_8.dat"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 102.997,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 103.252,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\portal_5"
+            }
+          },
+          {
+            "api": "GetKeyboardState",
+            "category": "process",
+            "timestamp": 104.409,
+            "arguments": {}
+          },
+          {
+            "api": "GetForegroundWindow",
+            "category": "system",
+            "timestamp": 106.247,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 106.538,
+            "arguments": {}
+          },
+          {
+            "api": "GetForegroundWindow",
+            "category": "system",
+            "timestamp": 108.528,
+            "arguments": {}
+          },
+          {
+            "api": "GetKeyState",
+            "category": "process",
+            "timestamp": 110.156,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 110.206,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 110.311,
+            "arguments": {}
+          },
+          {
+            "api": "BitBlt",
+            "category": "ui",
+            "timestamp": 111.354,
+            "arguments": {}
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 111.987,
+            "arguments": {}
+          },
+          {
+            "api": "ReleaseDC",
+            "category": "ui",
+            "timestamp": 113.047,
+            "arguments": {}
+          },
+          {
+            "api": "OpenClipboard",
+            "category": "ui",
+            "timestamp": 113.708,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 114.307,
+            "arguments": {}
+          },
+          {
+            "api": "FindFirstFileW",
+            "category": "system",
+            "timestamp": 114.919,
+            "arguments": {}
+          },
+          {
+            "api": "FindNextFileW",
+            "category": "system",
+            "timestamp": 116.718,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 118.498,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 120.012,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 120.531,
+            "arguments": {
+              "HostName": "telemetry-3.files.example",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpSendRequest",
+            "category": "network",
+            "timestamp": 120.69,
+            "arguments": {
+              "HostName": "img-4.mail.test",
+              "IpAddress": "192.0.2.140",
+              "Port": 443
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 121.803,
+            "arguments": {
+              "HostName": "telemetry-5.portal.example",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 123.61,
+            "arguments": {
+              "HostName": "img-6.beta.test",
+              "IpAddress": "192.0.2.140",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 125.534,
+            "arguments": {
+              "HostName": "telemetry-7.sync.example",
+              "IpAddress": "198.51.100.118",
+              "Port": 443
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 126.359,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 126.887,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\sync\\capture_3"
+            }
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 128.027,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 129.595,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\bob\\AppData\\Local\\Temp\\cap_1.png",
+        "C:\\ProgramData\\auth\\keylog_2.dat",
+        "C:\\Users\\alice\\AppData\\Roaming\\cloud\\clip_3.txt",
+        "C:\\Users\\finance\\AppData\\Local\\Temp\\cap_4.png",
+        "C:\\ProgramData\\auth\\keylog_5.dat",
+        "C:\\Users\\hr\\AppData\\Roaming\\sync\\clip_6.txt",
+        "C:\\Users\\public\\AppData\\Local\\Temp\\cap_7.png",
+        "C:\\ProgramData\\beta\\keylog_8.dat",
+        "C:\\Users\\carol\\AppData\\Roaming\\portal\\clip_9.txt",
+        "C:\\Users\\alice\\AppData\\Local\\Temp\\cap_10.png",
+        "C:\\Users\\alice\\AppData\\Roaming\\sync\\settings_1.ini",
+        "C:\\Users\\dave\\AppData\\Local\\backup\\cache_2.db",
+        "C:\\Users\\hr\\AppData\\Roaming\\auth\\settings_3.ini",
+        "C:\\Users\\public\\AppData\\Local\\sync\\cache_4.db",
+        "C:\\Users\\bob\\AppData\\Roaming\\sync\\settings_5.ini",
+        "C:\\Users\\hr\\AppData\\Local\\sync\\cache_6.db",
+        "C:\\Users\\public\\AppData\\Roaming\\cloud\\settings_7.ini",
+        "C:\\Users\\erin\\AppData\\Local\\cloud\\cache_8.db",
+        "C:\\Users\\bob\\AppData\\Roaming\\sync\\settings_9.ini"
+      ],
+      "keys": [
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\beta_monitor",
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\beta_2",
+        "HKCU\\Software\\sync\\capture_3",
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\files_monitor",
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\portal_5"
+      ],
+      "mutexes": [
+        "Global\\spyware_55"
+      ],
+      "executed_commands": []
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "telemetry-1.mail.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.140"
+          },
+          {
+            "data": "198.51.100.118"
+          }
+        ]
+      },
+      {
+        "request": "img-2.beta.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.140"
+          },
+          {
+            "data": "198.51.100.118"
+          }
+        ]
+      },
+      {
+        "request": "telemetry-3.files.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.140"
+          },
+          {
+            "data": "198.51.100.118"
+          }
+        ]
+      },
+      {
+        "request": "img-4.mail.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.140"
+          },
+          {
+            "data": "198.51.100.118"
+          }
+        ]
+      },
+      {
+        "request": "telemetry-5.portal.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.140"
+          },
+          {
+            "data": "198.51.100.118"
+          }
+        ]
+      },
+      {
+        "request": "img-6.beta.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.140"
+          },
+          {
+            "data": "198.51.100.118"
+          }
+        ]
+      },
+      {
+        "request": "telemetry-7.sync.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.140"
+          },
+          {
+            "data": "198.51.100.118"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "telemetry-1.mail.example",
+        "uri": "https://telemetry-1.mail.example/img",
+        "method": "GET"
+      },
+      {
+        "host": "img-2.beta.test",
+        "uri": "https://img-2.beta.test/api",
+        "method": "GET"
+      },
+      {
+        "host": "telemetry-3.files.example",
+        "uri": "https://telemetry-3.files.example/download",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.140",
+      "198.51.100.118"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.140:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "spyware",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

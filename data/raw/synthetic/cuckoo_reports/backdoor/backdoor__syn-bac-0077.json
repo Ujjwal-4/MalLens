@@ -1,0 +1,1108 @@
+{
+  "info": {
+    "id": 33,
+    "score": 9.13,
+    "malscore": 9.13,
+    "duration": 96,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-bac-0077.exe",
+      "sha256": "fd9a2c7b0107a4bb1da22f52aef75f9fedc96b922ababa8dc6f5948cc97c1cf0",
+      "size": 719270
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1033,
+        "process_name": "syn-bac-0077.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 0.573,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 1.54,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 3.225,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 3.695,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 4.775,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 5.614,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 6.845,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\filesagent"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 7.016,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\cloud\\c2_3"
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 8.441,
+            "arguments": {
+              "HostName": "c2-3.sync-backup.example",
+              "IpAddress": "203.0.113.242",
+              "Port": 53
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 9.413,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 10.209,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 10.883,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 12.235,
+            "arguments": {
+              "HostName": "c2-1.sync-files.example",
+              "IpAddress": "192.0.2.4",
+              "Port": 53
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 12.67,
+            "arguments": {
+              "HostName": "relay-2.backup.test",
+              "IpAddress": "198.51.100.164",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 14.178,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 15.312,
+            "arguments": {}
+          },
+          {
+            "api": "PeekNamedPipe",
+            "category": "system",
+            "timestamp": 16.731,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 16.808,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\AppData\\Roaming\\sync\\config.ini"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 17.526,
+            "arguments": {
+              "CommandLine": "powershell.exe -c Get-Process"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 18.627,
+            "arguments": {
+              "CommandLine": "cmd.exe /c systeminfo"
+            }
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 19.007,
+            "arguments": {}
+          },
+          {
+            "api": "GetAdaptersInfo",
+            "category": "system",
+            "timestamp": 20.727,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 21.722,
+            "arguments": {}
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 23.113,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 23.268,
+            "arguments": {}
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 25.157,
+            "arguments": {
+              "HostName": "relay-2.backup.test",
+              "IpAddress": "198.51.100.164",
+              "Port": 443
+            }
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 25.809,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\filesagent"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 26.706,
+            "arguments": {
+              "FileName": "C:\\Users\\erin\\AppData\\Roaming\\auth\\config.ini"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 28.307,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\portal\\state_2.dat"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 28.668,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\betaagent"
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 30.463,
+            "arguments": {
+              "HostName": "c2-1.sync-files.example",
+              "IpAddress": "192.0.2.4",
+              "Port": 53
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 31.988,
+            "arguments": {
+              "FileName": "C:\\Users\\finance\\AppData\\Roaming\\portal\\config.ini"
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 33.863,
+            "arguments": {
+              "HostName": "c2-3.sync-backup.example",
+              "IpAddress": "203.0.113.242",
+              "Port": 53
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 34.451,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 35.916,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "WSAStartup",
+            "category": "network",
+            "timestamp": 37.538,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 39.09,
+            "arguments": {
+              "HostName": "c2-1.sync-files.example",
+              "IpAddress": "192.0.2.4",
+              "Port": 53
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 39.28,
+            "arguments": {
+              "HostName": "relay-2.backup.test",
+              "IpAddress": "198.51.100.164",
+              "Port": 443
+            }
+          },
+          {
+            "api": "select",
+            "category": "network",
+            "timestamp": 40.6,
+            "arguments": {
+              "HostName": "c2-3.sync-backup.example",
+              "IpAddress": "203.0.113.242",
+              "Port": 53
+            }
+          },
+          {
+            "api": "WinHttpSendRequest",
+            "category": "network",
+            "timestamp": 42.512,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "select",
+            "category": "network",
+            "timestamp": 44.349,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 44.694,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 46.047,
+            "arguments": {
+              "FileName": "C:\\Windows\\Temp\\alpha_3.log"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 46.572,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\portal\\agent_4.exe"
+            }
+          },
+          {
+            "api": "CreatePipe",
+            "category": "system",
+            "timestamp": 48.352,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 49.302,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 50.608,
+            "arguments": {
+              "CommandLine": "cmd.exe /c ipconfig /all"
+            }
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 51.219,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 51.922,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 52.442,
+            "arguments": {}
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 53.476,
+            "arguments": {
+              "HostName": "c2-3.sync-backup.example",
+              "IpAddress": "203.0.113.242",
+              "Port": 53
+            }
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 54.67,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 55.734,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 57.027,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 57.587,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\mail\\state_8.dat"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 58.698,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Roaming\\update\\config.ini"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 59.34,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\filesagent"
+            }
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 61.216,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WSAStartup",
+            "category": "network",
+            "timestamp": 62.075,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 63.005,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 63.803,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 65.397,
+            "arguments": {}
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 67.089,
+            "arguments": {
+              "HostName": "c2-3.sync-backup.example",
+              "IpAddress": "203.0.113.242",
+              "Port": 53
+            }
+          },
+          {
+            "api": "select",
+            "category": "network",
+            "timestamp": 67.797,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 68.098,
+            "arguments": {
+              "CommandLine": "cmd.exe /c systeminfo"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 68.926,
+            "arguments": {
+              "CommandLine": "cmd.exe /c whoami"
+            }
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 70.058,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 71.897,
+            "arguments": {}
+          },
+          {
+            "api": "GetAdaptersInfo",
+            "category": "system",
+            "timestamp": 73.417,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 75.046,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 75.108,
+            "arguments": {}
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 76.696,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 76.877,
+            "arguments": {
+              "HostName": "c2-1.sync-files.example",
+              "IpAddress": "192.0.2.4",
+              "Port": 53
+            }
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 78.542,
+            "arguments": {
+              "HostName": "relay-2.backup.test",
+              "IpAddress": "198.51.100.164",
+              "Port": 443
+            }
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 80.141,
+            "arguments": {
+              "HostName": "c2-3.sync-backup.example",
+              "IpAddress": "203.0.113.242",
+              "Port": 53
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 80.324,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_agent"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 81.153,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\sync\\state_10.dat"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 81.525,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\AppData\\Roaming\\sync\\config.ini"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 82.268,
+            "arguments": {
+              "FileName": "C:\\Windows\\Temp\\update_1.tmp"
+            }
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 83.682,
+            "arguments": {
+              "CommandLine": "cmd.exe /c systeminfo"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 84.359,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\cloud\\agent_1.exe"
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 85.26,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 86.108,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 87.844,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WSAStartup",
+            "category": "network",
+            "timestamp": 89.73,
+            "arguments": {
+              "HostName": "c2-1.sync-files.example",
+              "IpAddress": "192.0.2.4",
+              "Port": 53
+            }
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 90.436,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 91.024,
+            "arguments": {}
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 91.503,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpReadData",
+            "category": "network",
+            "timestamp": 91.958,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "PeekNamedPipe",
+            "category": "system",
+            "timestamp": 93.488,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 94.403,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\mail\\state_4.dat"
+            }
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 95.464,
+            "arguments": {
+              "CommandLine": "cmd.exe /c ipconfig /all"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 95.769,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\cloud\\state_6.dat"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 97.768,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 97.982,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 99.473,
+            "arguments": {}
+          },
+          {
+            "api": "GetAdaptersInfo",
+            "category": "system",
+            "timestamp": 101.382,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 101.469,
+            "arguments": {
+              "CommandLine": "cmd.exe /c net user"
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 102.943,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 103.923,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 104.889,
+            "arguments": {}
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 105.446,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 106.061,
+            "arguments": {
+              "HostName": "c2-1.sync-files.example",
+              "IpAddress": "192.0.2.4",
+              "Port": 53
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 107.599,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 109.575,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 110.012,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_agent"
+            }
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 110.984,
+            "arguments": {
+              "CommandLine": "cmd.exe /c ipconfig /all"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 111.32,
+            "arguments": {
+              "FileName": "C:\\Users\\erin\\AppData\\Roaming\\auth\\config.ini"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 112.489,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\portal\\state_2.dat"
+            }
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 113.38,
+            "arguments": {
+              "HostName": "relay-2.backup.test",
+              "IpAddress": "198.51.100.164",
+              "Port": 443
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 114.33,
+            "arguments": {
+              "HostName": "c2-3.sync-backup.example",
+              "IpAddress": "203.0.113.242",
+              "Port": 53
+            }
+          },
+          {
+            "api": "recv",
+            "category": "network",
+            "timestamp": 116.296,
+            "arguments": {
+              "HostName": "relay-4.alpha.test",
+              "IpAddress": "192.0.2.4",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WSAStartup",
+            "category": "network",
+            "timestamp": 117.579,
+            "arguments": {
+              "HostName": "c2-5.sync-files.example",
+              "IpAddress": "198.51.100.164",
+              "Port": 53
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 118.826,
+            "arguments": {
+              "HostName": "relay-6.backup.test",
+              "IpAddress": "203.0.113.242",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 119.487,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\ProgramData\\cloud\\agent_1.exe",
+        "C:\\Users\\public\\AppData\\Roaming\\backup\\cache_2.bin",
+        "C:\\Windows\\Temp\\alpha_3.log",
+        "C:\\ProgramData\\portal\\agent_4.exe",
+        "C:\\Users\\finance\\AppData\\Roaming\\alpha\\cache_5.bin",
+        "C:\\Windows\\Temp\\mail_6.log",
+        "C:\\ProgramData\\beta\\agent_7.exe",
+        "C:\\Users\\erin\\AppData\\Roaming\\auth\\config.ini",
+        "C:\\ProgramData\\portal\\state_2.dat",
+        "C:\\Users\\hr\\AppData\\Roaming\\portal\\config.ini",
+        "C:\\ProgramData\\mail\\state_4.dat",
+        "C:\\Users\\finance\\AppData\\Roaming\\portal\\config.ini",
+        "C:\\ProgramData\\cloud\\state_6.dat",
+        "C:\\Users\\dave\\AppData\\Roaming\\auth\\config.ini",
+        "C:\\ProgramData\\mail\\state_8.dat",
+        "C:\\Users\\alice\\AppData\\Roaming\\update\\config.ini",
+        "C:\\ProgramData\\sync\\state_10.dat",
+        "C:\\Users\\carol\\AppData\\Roaming\\sync\\config.ini"
+      ],
+      "keys": [
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_agent",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\filesagent",
+        "HKCU\\Software\\cloud\\c2_3",
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_agent",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\betaagent"
+      ],
+      "mutexes": [
+        "Global\\backdoor_33"
+      ],
+      "executed_commands": [
+        "cmd.exe /c whoami",
+        "cmd.exe /c ipconfig /all",
+        "cmd.exe /c net user",
+        "powershell.exe -c Get-Process",
+        "cmd.exe /c systeminfo"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "c2-1.sync-files.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.4"
+          },
+          {
+            "data": "198.51.100.164"
+          }
+        ]
+      },
+      {
+        "request": "relay-2.backup.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.4"
+          },
+          {
+            "data": "198.51.100.164"
+          }
+        ]
+      },
+      {
+        "request": "c2-3.sync-backup.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.4"
+          },
+          {
+            "data": "198.51.100.164"
+          }
+        ]
+      },
+      {
+        "request": "relay-4.alpha.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.4"
+          },
+          {
+            "data": "198.51.100.164"
+          }
+        ]
+      },
+      {
+        "request": "c2-5.sync-files.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.4"
+          },
+          {
+            "data": "198.51.100.164"
+          }
+        ]
+      },
+      {
+        "request": "relay-6.backup.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.4"
+          },
+          {
+            "data": "198.51.100.164"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "c2-1.sync-files.example",
+        "uri": "https://c2-1.sync-files.example/gate",
+        "method": "GET"
+      },
+      {
+        "host": "relay-2.backup.test",
+        "uri": "https://relay-2.backup.test/report",
+        "method": "GET"
+      },
+      {
+        "host": "c2-3.sync-backup.example",
+        "uri": "https://c2-3.sync-backup.example/download",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.4",
+      "198.51.100.164",
+      "203.0.113.242"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.4:53",
+        "dport": 53
+      },
+      {
+        "dst": "198.51.100.164:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "backdoor",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

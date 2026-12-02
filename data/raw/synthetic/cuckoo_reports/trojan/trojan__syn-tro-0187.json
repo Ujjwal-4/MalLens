@@ -1,0 +1,854 @@
+{
+  "info": {
+    "id": 29,
+    "score": 8.0,
+    "malscore": 8.0,
+    "duration": 124,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-tro-0187.exe",
+      "sha256": "797763e2b22f050455a83b4c464452002f7be4de3537acbfcdff65c07e9769d0",
+      "size": 1285400
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1029,
+        "process_name": "syn-tro-0187.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 2.286,
+            "arguments": {}
+          },
+          {
+            "api": "GetLastError",
+            "category": "system",
+            "timestamp": 3.619,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 4.515,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 5.032,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 6.648,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 8.648,
+            "arguments": {}
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 9.642,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_1"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 11.532,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.3"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 12.108,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 13.574,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 14.929,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "lsass.exe"
+            }
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 16.394,
+            "arguments": {}
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 16.452,
+            "arguments": {}
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 16.899,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "lsass.exe"
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 17.333,
+            "arguments": {}
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 18.873,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 19.975,
+            "arguments": {}
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 20.676,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 22.068,
+            "arguments": {}
+          },
+          {
+            "api": "GetVolumeInformationW",
+            "category": "system",
+            "timestamp": 23.797,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 25.063,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 25.228,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 26.94,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 28.3,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.3"
+            }
+          },
+          {
+            "api": "OpenSCManagerW",
+            "category": "system",
+            "timestamp": 28.739,
+            "arguments": {}
+          },
+          {
+            "api": "NtMapViewOfSection",
+            "category": "process",
+            "timestamp": 30.64,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CreateRemoteThread",
+            "category": "process",
+            "timestamp": 31.506,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 32.951,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "CreateRemoteThread",
+            "category": "process",
+            "timestamp": 34.266,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "lsass.exe"
+            }
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 34.425,
+            "arguments": {}
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 35.286,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 35.955,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 36.679,
+            "arguments": {}
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 37.036,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 38.876,
+            "arguments": {}
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 39.89,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 40.856,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 41.644,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 43.569,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 45.178,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 46.939,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 47.602,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 49.162,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 50.684,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 51.031,
+            "arguments": {}
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 52.602,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\mail\\install_4"
+            }
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 53.912,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_5"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 54.201,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 55.446,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 57.28,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "NtQueryInformationProcess",
+            "category": "process",
+            "timestamp": 58.446,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 58.657,
+            "arguments": {}
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 59.587,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 59.869,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 60.185,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 60.536,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 62.249,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 62.77,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 62.897,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 64.706,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\authsvc"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 65.88,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 67.555,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 67.857,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Classes\\CLSID\\{guid}\\InprocServer32"
+            }
+          },
+          {
+            "api": "StartServiceW",
+            "category": "system",
+            "timestamp": 68.69,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 69.081,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\update\\svc_1.dll"
+            }
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 70.541,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\authsvc"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 71.115,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 72.497,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "lsass.exe"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 74.414,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 74.92,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 75.304,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 76.298,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 77.324,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 77.843,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 78.169,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 78.462,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 79.517,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 81.28,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 81.609,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 82.39,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 83.794,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 85.677,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 86.183,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_5"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 87.546,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 88.493,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\AppData\\Roaming\\portal\\updater_5.exe"
+            }
+          },
+          {
+            "api": "StartServiceW",
+            "category": "system",
+            "timestamp": 89.967,
+            "arguments": {}
+          },
+          {
+            "api": "OpenSCManagerW",
+            "category": "system",
+            "timestamp": 90.262,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 91.755,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\mail\\install_4"
+            }
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 93.645,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 94.148,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 94.364,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 95.074,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 96.391,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "IsDebuggerPresent",
+            "category": "system",
+            "timestamp": 97.172,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 97.268,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 98.031,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 99.658,
+            "arguments": {}
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 99.896,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 100.007,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 100.262,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 100.39,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 101.718,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 103.138,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 103.317,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 103.655,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 105.084,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\mail\\install_4"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 105.858,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 105.984,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 106.78,
+            "arguments": {
+              "FileName": "C:\\Users\\erin\\AppData\\Roaming\\cloud\\config_8.json"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 108.681,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.9"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 110.347,
+            "arguments": {
+              "FileName": "C:\\Users\\finance\\AppData\\Roaming\\alpha\\config_10.json"
+            }
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 111.143,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 111.953,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 113.806,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\ProgramData\\update\\svc_1.dll",
+        "C:\\Users\\public\\AppData\\Roaming\\sync\\updater_2.exe",
+        "C:\\Users\\dave\\AppData\\Local\\Temp\\install_3.dat",
+        "C:\\ProgramData\\files\\svc_4.dll",
+        "C:\\Users\\dave\\AppData\\Roaming\\portal\\updater_5.exe",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts",
+        "C:\\Users\\erin\\AppData\\Roaming\\backup\\config_2.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.3",
+        "C:\\Users\\alice\\AppData\\Roaming\\sync\\config_4.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.5",
+        "C:\\Users\\public\\AppData\\Roaming\\beta\\config_6.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.7",
+        "C:\\Users\\erin\\AppData\\Roaming\\cloud\\config_8.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.9",
+        "C:\\Users\\finance\\AppData\\Roaming\\alpha\\config_10.json"
+      ],
+      "keys": [
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_1",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\updatesvc",
+        "HKLM\\SOFTWARE\\Classes\\CLSID\\{guid}\\InprocServer32",
+        "HKCU\\Software\\mail\\install_4",
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\sync_5",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\authsvc"
+      ],
+      "mutexes": [
+        "Global\\trojan_29"
+      ],
+      "executed_commands": [
+        "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+      ]
+    }
+  },
+  "network": {},
+  "metadata": {
+    "synthetic": true,
+    "family": "trojan",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

@@ -1,0 +1,647 @@
+{
+  "info": {
+    "id": 5,
+    "score": 2.95,
+    "malscore": 2.95,
+    "duration": 117,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-ben-0091.exe",
+      "sha256": "0c2c04a5f3a2943f60eecd910fd4006ec237a9c751e8750b3201736832c805e0",
+      "size": 7939575
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1005,
+        "process_name": "syn-ben-0091.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetLastError",
+            "category": "system",
+            "timestamp": 1.274,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 1.981,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 3.172,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 4.31,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 5.525,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 6.733,
+            "arguments": {}
+          },
+          {
+            "api": "SHGetFolderPathW",
+            "category": "system",
+            "timestamp": 7.794,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 8.617,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 9.27,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 11.182,
+            "arguments": {}
+          },
+          {
+            "api": "ReleaseDC",
+            "category": "ui",
+            "timestamp": 13.168,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 14.566,
+            "arguments": {
+              "CommandLine": "chrome.exe --type=renderer"
+            }
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 16.041,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\files\\Settings"
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 17.994,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 18.154,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\auth\\RecentFiles"
+            }
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 19.031,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 19.844,
+            "arguments": {
+              "HostName": "www.alpha.example",
+              "IpAddress": "198.51.100.196",
+              "Port": 80
+            }
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 20.237,
+            "arguments": {}
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 21.705,
+            "arguments": {
+              "HostName": "update.adventure.example.4",
+              "IpAddress": "192.0.2.144",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 22.854,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpSendRequest",
+            "category": "network",
+            "timestamp": 23.953,
+            "arguments": {
+              "HostName": "update.adventure.example",
+              "IpAddress": "203.0.113.197",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 24.127,
+            "arguments": {
+              "HostName": "www.alpha.example",
+              "IpAddress": "192.0.2.144",
+              "Port": 80
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 24.534,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 26.53,
+            "arguments": {
+              "CommandLine": "chrome.exe --type=renderer"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 28.019,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 28.621,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 29.389,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 29.489,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 31.112,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\northwind2"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 31.529,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\auth\\RecentFiles"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 32.582,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\files\\Settings"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 34.404,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 36.195,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\auth\\RecentFiles"
+            }
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 36.903,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 37.842,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\northwind2"
+            }
+          },
+          {
+            "api": "MessageBoxW",
+            "category": "system",
+            "timestamp": 38.193,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 38.736,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 40.291,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\northwind2"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 41.76,
+            "arguments": {
+              "FileName": "C:\\Users\\finance\\AppData\\Local\\northwind\\cache_3.dat"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 43.279,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\Pictures\\screenshot_4.png"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 44.97,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 46.753,
+            "arguments": {
+              "HostName": "www.alpha.example",
+              "IpAddress": "203.0.113.197",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 47.6,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 48.706,
+            "arguments": {
+              "HostName": "update.adventure.example.4",
+              "IpAddress": "198.51.100.196",
+              "Port": 80
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 49.996,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 51.384,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 53.296,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 54.984,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 56.255,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 58.195,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\northwind2"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 59.669,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\auth\\RecentFiles"
+            }
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 60.904,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\files\\Settings"
+            }
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 61.0,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 62.152,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\AppData\\Local\\Temp\\download_1.tmp"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 63.182,
+            "arguments": {
+              "FileName": "C:\\Users\\erin\\Documents\\notes_1.txt"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 63.241,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\Downloads\\setup_2.msi"
+            }
+          },
+          {
+            "api": "ReleaseDC",
+            "category": "ui",
+            "timestamp": 64.618,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 66.048,
+            "arguments": {}
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 66.296,
+            "arguments": {
+              "HostName": "update.adventure.example.4",
+              "IpAddress": "198.51.100.196",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 66.45,
+            "arguments": {
+              "HostName": "www.update.example",
+              "IpAddress": "203.0.113.197",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 66.911,
+            "arguments": {
+              "HostName": "update.adventure.example",
+              "IpAddress": "192.0.2.144",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 67.49,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 68.963,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 69.771,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 69.914,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 71.852,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\erin\\Documents\\notes_1.txt",
+        "C:\\Users\\alice\\Downloads\\setup_2.msi",
+        "C:\\Users\\finance\\AppData\\Local\\northwind\\cache_3.dat",
+        "C:\\Users\\bob\\Pictures\\screenshot_4.png",
+        "C:\\ProgramData\\northwind\\logs\\app_5.log",
+        "C:\\Users\\finance\\Documents\\notes_6.txt",
+        "C:\\Users\\carol\\Downloads\\setup_7.msi",
+        "C:\\Users\\erin\\AppData\\Local\\northwind\\cache_8.dat",
+        "C:\\Users\\alice\\Pictures\\screenshot_9.png",
+        "C:\\ProgramData\\contoso\\logs\\app_10.log",
+        "C:\\Users\\hr\\Documents\\notes_11.txt",
+        "C:\\Users\\carol\\Downloads\\setup_12.msi",
+        "C:\\Users\\dave\\AppData\\Local\\adventure\\cache_13.dat",
+        "C:\\Users\\erin\\Documents\\report_1.docx",
+        "C:\\Users\\dave\\AppData\\Roaming\\adventure\\config_2.json",
+        "C:\\ProgramData\\fabrikam\\logs\\session_3.log",
+        "C:\\Users\\public\\Documents\\report_4.docx"
+      ],
+      "keys": [
+        "HKCU\\Software\\northwind\\files\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\northwind2",
+        "HKCU\\Software\\adventure\\auth\\RecentFiles"
+      ],
+      "mutexes": [
+        "Global\\benign_5"
+      ],
+      "executed_commands": [
+        "msiexec.exe /i C:\\Users\\erin\\Downloads\\setup_1.msi /quiet",
+        "explorer.exe",
+        "OfficeClickToRun.exe /update",
+        "chrome.exe --type=renderer"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "update.adventure.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.144"
+          },
+          {
+            "data": "198.51.100.196"
+          }
+        ]
+      },
+      {
+        "request": "www.alpha.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.144"
+          },
+          {
+            "data": "198.51.100.196"
+          }
+        ]
+      },
+      {
+        "request": "fonts.cloud.invalid",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.144"
+          },
+          {
+            "data": "198.51.100.196"
+          }
+        ]
+      },
+      {
+        "request": "update.adventure.example.4",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.144"
+          },
+          {
+            "data": "198.51.100.196"
+          }
+        ]
+      },
+      {
+        "request": "www.update.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.144"
+          },
+          {
+            "data": "198.51.100.196"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "update.adventure.example",
+        "uri": "https://update.adventure.example/update",
+        "method": "GET"
+      },
+      {
+        "host": "www.alpha.example",
+        "uri": "https://www.alpha.example/api",
+        "method": "GET"
+      },
+      {
+        "host": "fonts.cloud.invalid",
+        "uri": "https://fonts.cloud.invalid/gate",
+        "method": "GET"
+      },
+      {
+        "host": "update.adventure.example.4",
+        "uri": "https://update.adventure.example.4/update",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.144",
+      "198.51.100.196",
+      "203.0.113.197"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.144:80",
+        "dport": 80
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "benign",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

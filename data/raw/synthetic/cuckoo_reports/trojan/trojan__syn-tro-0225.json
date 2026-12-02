@@ -1,0 +1,927 @@
+{
+  "info": {
+    "id": 27,
+    "score": 9.08,
+    "malscore": 9.08,
+    "duration": 127,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-tro-0225.exe",
+      "sha256": "3ecc124da739fd95a79c8cef53ebfc25c174a98c25743ac2b4b98a467f1e0391",
+      "size": 545646
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1027,
+        "process_name": "syn-tro-0225.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 1.045,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 1.19,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 2.141,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 3.508,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 4.274,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 4.925,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 5.498,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 5.566,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.3"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 6.102,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\alphasvc"
+            }
+          },
+          {
+            "api": "StartServiceW",
+            "category": "system",
+            "timestamp": 6.198,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 7.177,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\auth\\install_4"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 8.438,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_5"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 9.783,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 10.803,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 12.605,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 12.964,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "LoadLibraryW",
+            "category": "system",
+            "timestamp": 13.181,
+            "arguments": {}
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 14.759,
+            "arguments": {
+              "HostName": "dl-2.alpha.test",
+              "IpAddress": "203.0.113.67",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 15.808,
+            "arguments": {
+              "HostName": "cdn-3.files.example",
+              "IpAddress": "192.0.2.130",
+              "Port": 443
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 16.246,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 16.818,
+            "arguments": {
+              "HostName": "cdn-1.portal.example",
+              "IpAddress": "192.0.2.155",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 18.675,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 20.487,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 22.079,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 22.265,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 23.088,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 24.885,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 25.422,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 27.209,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_1"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 28.721,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.9"
+            }
+          },
+          {
+            "api": "OpenSCManagerW",
+            "category": "system",
+            "timestamp": 29.226,
+            "arguments": {}
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 30.842,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 32.769,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_5"
+            }
+          },
+          {
+            "api": "NtQueryInformationProcess",
+            "category": "process",
+            "timestamp": 34.259,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "GetKeyboardState",
+            "category": "process",
+            "timestamp": 35.886,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 36.839,
+            "arguments": {
+              "HostName": "dl-4.files.test",
+              "IpAddress": "192.0.2.155",
+              "Port": 443
+            }
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 37.734,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 38.022,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 39.181,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 39.254,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 39.716,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 41.139,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 41.568,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 42.23,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 43.355,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 44.857,
+            "arguments": {}
+          },
+          {
+            "api": "OpenSCManagerW",
+            "category": "system",
+            "timestamp": 46.012,
+            "arguments": {}
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 47.8,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.11"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 48.767,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "CreateRemoteThread",
+            "category": "process",
+            "timestamp": 49.332,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 50.551,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 52.062,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 53.602,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "CreateRemoteThread",
+            "category": "process",
+            "timestamp": 55.342,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 56.377,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 56.692,
+            "arguments": {
+              "HostName": "dl-4.files.test",
+              "IpAddress": "192.0.2.155",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 57.982,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 59.606,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 60.615,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 61.32,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 62.668,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 64.614,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\updatesvc"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 65.16,
+            "arguments": {}
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 66.235,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_1"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 67.192,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\update\\svc_1.dll"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 67.665,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Classes\\CLSID\\{guid}\\InprocServer32"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 68.693,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\auth\\install_4"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 70.431,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_5"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 70.847,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\updatesvc"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 71.435,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "NtMapViewOfSection",
+            "category": "process",
+            "timestamp": 72.51,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 73.128,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 73.8,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 73.967,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 74.582,
+            "arguments": {
+              "HostName": "cdn-3.files.example",
+              "IpAddress": "198.51.100.190",
+              "Port": 443
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 75.731,
+            "arguments": {}
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 76.261,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 76.353,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 77.295,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 78.446,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 79.881,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 80.235,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 80.916,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 81.127,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 82.866,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 83.297,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 84.583,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Classes\\CLSID\\{guid}\\InprocServer32"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 84.948,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.3"
+            }
+          },
+          {
+            "api": "StartServiceW",
+            "category": "system",
+            "timestamp": 86.204,
+            "arguments": {}
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 88.073,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 89.306,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CreateRemoteThread",
+            "category": "process",
+            "timestamp": 90.109,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 90.905,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 92.855,
+            "arguments": {}
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 93.818,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "CreateRemoteThread",
+            "category": "process",
+            "timestamp": 95.342,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start",
+              "ProcessName": "explorer.exe"
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 97.04,
+            "arguments": {
+              "HostName": "cdn-1.portal.example",
+              "IpAddress": "198.51.100.220",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 98.688,
+            "arguments": {
+              "HostName": "dl-2.alpha.test",
+              "IpAddress": "203.0.113.67",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 100.364,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 102.007,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 102.801,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 104.059,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 104.41,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 105.729,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\ProgramData\\update\\svc_1.dll",
+        "C:\\Users\\dave\\AppData\\Roaming\\backup\\updater_2.exe",
+        "C:\\Users\\dave\\AppData\\Local\\Temp\\install_3.dat",
+        "C:\\ProgramData\\beta\\svc_4.dll",
+        "C:\\Users\\carol\\AppData\\Roaming\\update\\updater_5.exe",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts",
+        "C:\\Users\\public\\AppData\\Roaming\\update\\config_2.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.3",
+        "C:\\Users\\finance\\AppData\\Roaming\\auth\\config_4.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.5",
+        "C:\\Users\\bob\\AppData\\Roaming\\cloud\\config_6.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.7",
+        "C:\\Users\\finance\\AppData\\Roaming\\backup\\config_8.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.9",
+        "C:\\Users\\dave\\AppData\\Roaming\\alpha\\config_10.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.11"
+      ],
+      "keys": [
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_1",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\alphasvc",
+        "HKLM\\SOFTWARE\\Classes\\CLSID\\{guid}\\InprocServer32",
+        "HKCU\\Software\\auth\\install_4",
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\portal_5",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\updatesvc",
+        "HKLM\\SOFTWARE\\Classes\\CLSID\\{guid}\\InprocServer32.7"
+      ],
+      "mutexes": [
+        "Global\\trojan_27"
+      ],
+      "executed_commands": [
+        "rundll32.exe C:\\ProgramData\\mail\\svc_1.dll,Start"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "cdn-1.portal.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.155"
+          },
+          {
+            "data": "198.51.100.220"
+          }
+        ]
+      },
+      {
+        "request": "dl-2.alpha.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.155"
+          },
+          {
+            "data": "198.51.100.220"
+          }
+        ]
+      },
+      {
+        "request": "cdn-3.files.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.155"
+          },
+          {
+            "data": "198.51.100.220"
+          }
+        ]
+      },
+      {
+        "request": "dl-4.files.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.155"
+          },
+          {
+            "data": "198.51.100.220"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "cdn-1.portal.example",
+        "uri": "https://cdn-1.portal.example/download",
+        "method": "GET"
+      },
+      {
+        "host": "dl-2.alpha.test",
+        "uri": "https://dl-2.alpha.test/update",
+        "method": "GET"
+      },
+      {
+        "host": "cdn-3.files.example",
+        "uri": "https://cdn-3.files.example/gate",
+        "method": "GET"
+      },
+      {
+        "host": "dl-4.files.test",
+        "uri": "https://dl-4.files.test/img",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.155",
+      "198.51.100.220",
+      "203.0.113.67",
+      "192.0.2.130",
+      "198.51.100.190"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.155:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "trojan",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

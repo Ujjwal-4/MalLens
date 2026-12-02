@@ -1,0 +1,643 @@
+{
+  "info": {
+    "id": 10,
+    "score": 2.72,
+    "malscore": 2.72,
+    "duration": 90,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-ben-0483.exe",
+      "sha256": "1f82386d7f5d16007d8167406b19b03eb163a584b36db5f569d7e0d0e21fdc58",
+      "size": 5449794
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1010,
+        "process_name": "syn-ben-0483.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 1.191,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 1.363,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 2.048,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 3.483,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 5.229,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 5.573,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 5.989,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 7.808,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 9.775,
+            "arguments": {}
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 11.34,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\contoso2"
+            }
+          },
+          {
+            "api": "OleInitialize",
+            "category": "system",
+            "timestamp": 11.691,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 11.967,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 13.103,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\AppData\\Roaming\\fabrikam\\config_5.json"
+            }
+          },
+          {
+            "api": "ReleaseDC",
+            "category": "ui",
+            "timestamp": 13.447,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 14.855,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 15.488,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Roaming\\tailspin\\config_8.json"
+            }
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 16.791,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 17.332,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 17.878,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 18.055,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 18.21,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 19.113,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.178",
+              "Port": 80
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 19.424,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 19.8,
+            "arguments": {
+              "CommandLine": "chrome.exe --type=renderer"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 20.944,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\alice\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 22.896,
+            "arguments": {
+              "CommandLine": "explorer.exe"
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 23.818,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 24.325,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 24.956,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 25.587,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 26.771,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 27.751,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 29.628,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\sync\\Settings"
+            }
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 31.513,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\contoso2"
+            }
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 32.315,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 33.309,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 34.563,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\AppData\\Local\\adventure\\cache_3.dat"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 35.507,
+            "arguments": {
+              "FileName": "C:\\Users\\finance\\Pictures\\screenshot_4.png"
+            }
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 35.978,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 36.602,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\Documents\\notes_6.txt"
+            }
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 38.519,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 39.379,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\AppData\\Local\\contoso\\cache_8.dat"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 39.487,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 40.974,
+            "arguments": {}
+          },
+          {
+            "api": "CoCreateInstance",
+            "category": "system",
+            "timestamp": 42.738,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 43.27,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\Documents\\report_4.docx"
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 44.36,
+            "arguments": {
+              "HostName": "www.sync.example",
+              "IpAddress": "192.0.2.178",
+              "Port": 80
+            }
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 45.059,
+            "arguments": {
+              "HostName": "fonts.beta.invalid",
+              "IpAddress": "192.0.2.178",
+              "Port": 80
+            }
+          },
+          {
+            "api": "WinHttpOpen",
+            "category": "system",
+            "timestamp": 46.515,
+            "arguments": {}
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 47.485,
+            "arguments": {
+              "HostName": "www.sync.example",
+              "IpAddress": "192.0.2.178",
+              "Port": 80
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 49.484,
+            "arguments": {
+              "CommandLine": "OfficeClickToRun.exe /update"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 50.068,
+            "arguments": {
+              "CommandLine": "chrome.exe --type=renderer"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 51.718,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\alice\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 53.377,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 53.611,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\portal\\RecentFiles"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 53.764,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 55.556,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\adventure\\sync\\Settings"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 56.7,
+            "arguments": {}
+          },
+          {
+            "api": "SHGetFolderPathW",
+            "category": "system",
+            "timestamp": 57.98,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 59.843,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 60.359,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 62.168,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 63.937,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 64.667,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 65.72,
+            "arguments": {}
+          },
+          {
+            "api": "SetWindowPos",
+            "category": "system",
+            "timestamp": 65.963,
+            "arguments": {}
+          },
+          {
+            "api": "NtWriteFile",
+            "category": "file",
+            "timestamp": 67.447,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Roaming\\tailspin\\config_8.json"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 67.737,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 68.677,
+            "arguments": {
+              "FileName": "C:\\Users\\finance\\Documents\\notes_1.txt"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 69.556,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\Downloads\\setup_2.msi"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 70.412,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\AppData\\Local\\adventure\\cache_3.dat"
+            }
+          },
+          {
+            "api": "RegQueryValueExW",
+            "category": "registry",
+            "timestamp": 70.606,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\contoso\\update\\InstallPath"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 71.394,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\alice\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 72.373,
+            "arguments": {
+              "HostName": "www.sync.example",
+              "IpAddress": "192.0.2.178",
+              "Port": 80
+            }
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 72.535,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 73.168,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\finance\\Documents\\notes_1.txt",
+        "C:\\Users\\hr\\Downloads\\setup_2.msi",
+        "C:\\Users\\bob\\AppData\\Local\\adventure\\cache_3.dat",
+        "C:\\Users\\finance\\Pictures\\screenshot_4.png",
+        "C:\\ProgramData\\contoso\\logs\\app_5.log",
+        "C:\\Users\\hr\\Documents\\notes_6.txt",
+        "C:\\Users\\carol\\Downloads\\setup_7.msi",
+        "C:\\Users\\carol\\AppData\\Local\\contoso\\cache_8.dat",
+        "C:\\Users\\public\\Documents\\report_1.docx",
+        "C:\\Users\\alice\\AppData\\Roaming\\adventure\\config_2.json",
+        "C:\\ProgramData\\tailspin\\logs\\session_3.log",
+        "C:\\Users\\carol\\Documents\\report_4.docx",
+        "C:\\Users\\carol\\AppData\\Roaming\\fabrikam\\config_5.json",
+        "C:\\ProgramData\\tailspin\\logs\\session_6.log",
+        "C:\\Users\\carol\\Documents\\report_7.docx",
+        "C:\\Users\\alice\\AppData\\Roaming\\tailspin\\config_8.json"
+      ],
+      "keys": [
+        "HKCU\\Software\\adventure\\sync\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\contoso2",
+        "HKCU\\Software\\adventure\\portal\\RecentFiles",
+        "HKLM\\SOFTWARE\\contoso\\update\\InstallPath"
+      ],
+      "mutexes": [
+        "Global\\benign_10"
+      ],
+      "executed_commands": [
+        "msiexec.exe /i C:\\Users\\alice\\Downloads\\setup_1.msi /quiet",
+        "explorer.exe",
+        "OfficeClickToRun.exe /update",
+        "chrome.exe --type=renderer"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "update.northwind.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.178"
+          }
+        ]
+      },
+      {
+        "request": "www.sync.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.178"
+          }
+        ]
+      },
+      {
+        "request": "fonts.beta.invalid",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.178"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "update.northwind.example",
+        "uri": "https://update.northwind.example/report",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.178"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.178:80",
+        "dport": 80
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "benign",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

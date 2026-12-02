@@ -1,0 +1,613 @@
+{
+  "info": {
+    "id": 3,
+    "score": 6.0,
+    "malscore": 6.0,
+    "duration": 116,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-ben-0007.exe",
+      "sha256": "7844463eaa9ca6ddea0bb0c9bf117acc48ee4fe645c3ddf09fb4e8c572a8ba4d",
+      "size": 11356051
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1003,
+        "process_name": "syn-ben-0007.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetLastError",
+            "category": "system",
+            "timestamp": 1.195,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 2.834,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 4.738,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 6.399,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 7.353,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 8.823,
+            "arguments": {}
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 9.284,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2"
+            }
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 10.27,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 11.685,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 12.161,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 12.658,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\Documents\\notes_11.txt"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 13.239,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\Downloads\\setup_12.msi"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 13.377,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpSendRequest",
+            "category": "network",
+            "timestamp": 13.691,
+            "arguments": {
+              "HostName": "www.mail.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpConnect",
+            "category": "network",
+            "timestamp": 13.944,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 14.227,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\dave\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 15.656,
+            "arguments": {}
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 15.841,
+            "arguments": {}
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 16.397,
+            "arguments": {}
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 17.22,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\dave\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 19.076,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 20.308,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2"
+            }
+          },
+          {
+            "api": "RegOpenKeyExW",
+            "category": "registry",
+            "timestamp": 21.321,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\mail\\RecentFiles"
+            }
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 22.668,
+            "arguments": {}
+          },
+          {
+            "api": "CoInitializeEx",
+            "category": "system",
+            "timestamp": 24.569,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 25.802,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 26.632,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 28.255,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\Pictures\\screenshot_9.png"
+            }
+          },
+          {
+            "api": "GetDC",
+            "category": "ui",
+            "timestamp": 29.251,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 29.857,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 30.332,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 30.872,
+            "arguments": {
+              "FileName": "C:\\Users\\carol\\Documents\\report_1.docx"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 31.164,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\dave\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 31.951,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\fabrikam\\logs\\session_3.log"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 33.884,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\Documents\\report_4.docx"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 35.197,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\AppData\\Roaming\\tailspin\\config_5.json"
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 35.508,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 37.197,
+            "arguments": {}
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 38.295,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 40.113,
+            "arguments": {
+              "HostName": "www.mail.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 41.712,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 43.027,
+            "arguments": {}
+          },
+          {
+            "api": "CreateThread",
+            "category": "system",
+            "timestamp": 43.625,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 43.733,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 45.006,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 45.835,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 46.64,
+            "arguments": {
+              "RegKey": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2"
+            }
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 48.606,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 49.87,
+            "arguments": {}
+          },
+          {
+            "api": "SHGetFolderPathW",
+            "category": "system",
+            "timestamp": 51.332,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 52.088,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 52.192,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\AppData\\Roaming\\tailspin\\config_2.json"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 53.966,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 54.39,
+            "arguments": {
+              "FileName": "C:\\Users\\dave\\Documents\\report_4.docx"
+            }
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 54.795,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 55.023,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemMetrics",
+            "category": "system",
+            "timestamp": 56.342,
+            "arguments": {}
+          },
+          {
+            "api": "ReadFile",
+            "category": "system",
+            "timestamp": 57.907,
+            "arguments": {}
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 59.607,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\dave\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 61.155,
+            "arguments": {
+              "HostName": "www.mail.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "HttpOpenRequestW",
+            "category": "system",
+            "timestamp": 62.919,
+            "arguments": {}
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 63.862,
+            "arguments": {
+              "HostName": "www.mail.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 65.251,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 66.112,
+            "arguments": {
+              "HostName": "www.mail.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetConnectW",
+            "category": "network",
+            "timestamp": 67.232,
+            "arguments": {
+              "HostName": "update.northwind.example",
+              "IpAddress": "192.0.2.153",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 68.55,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\dave\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 70.535,
+            "arguments": {
+              "CommandLine": "msiexec.exe /i C:\\Users\\dave\\Downloads\\setup_1.msi /quiet"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 71.938,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\northwind\\mail\\RecentFiles"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 73.904,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 74.353,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\Users\\erin\\Documents\\notes_1.txt",
+        "C:\\Users\\erin\\Downloads\\setup_2.msi",
+        "C:\\Users\\erin\\AppData\\Local\\tailspin\\cache_3.dat",
+        "C:\\Users\\carol\\Pictures\\screenshot_4.png",
+        "C:\\ProgramData\\northwind\\logs\\app_5.log",
+        "C:\\Users\\carol\\Documents\\notes_6.txt",
+        "C:\\Users\\public\\Downloads\\setup_7.msi",
+        "C:\\Users\\bob\\AppData\\Local\\northwind\\cache_8.dat",
+        "C:\\Users\\public\\Pictures\\screenshot_9.png",
+        "C:\\ProgramData\\contoso\\logs\\app_10.log",
+        "C:\\Users\\public\\Documents\\notes_11.txt",
+        "C:\\Users\\dave\\Downloads\\setup_12.msi",
+        "C:\\Users\\carol\\Documents\\report_1.docx",
+        "C:\\Users\\hr\\AppData\\Roaming\\tailspin\\config_2.json",
+        "C:\\ProgramData\\fabrikam\\logs\\session_3.log",
+        "C:\\Users\\dave\\Documents\\report_4.docx",
+        "C:\\Users\\hr\\AppData\\Roaming\\tailspin\\config_5.json",
+        "C:\\ProgramData\\tailspin\\logs\\session_6.log"
+      ],
+      "keys": [
+        "HKCU\\Software\\adventure\\alpha\\Settings",
+        "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\adventure2",
+        "HKCU\\Software\\northwind\\mail\\RecentFiles",
+        "HKLM\\SOFTWARE\\contoso\\portal\\InstallPath",
+        "HKCU\\Software\\northwind\\cloud\\Settings"
+      ],
+      "mutexes": [
+        "Global\\benign_3"
+      ],
+      "executed_commands": [
+        "msiexec.exe /i C:\\Users\\dave\\Downloads\\setup_1.msi /quiet"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "update.northwind.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.153"
+          }
+        ]
+      },
+      {
+        "request": "www.mail.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.153"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "update.northwind.example",
+        "uri": "https://update.northwind.example/report",
+        "method": "GET"
+      },
+      {
+        "host": "www.mail.example",
+        "uri": "https://www.mail.example/download",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.153"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.153:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "benign",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

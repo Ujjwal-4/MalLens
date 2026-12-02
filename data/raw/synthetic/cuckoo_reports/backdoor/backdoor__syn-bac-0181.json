@@ -1,0 +1,713 @@
+{
+  "info": {
+    "id": 34,
+    "score": 9.49,
+    "malscore": 9.49,
+    "duration": 130,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-bac-0181.exe",
+      "sha256": "9ae659c50164a046a3110767d1639c09afff08d81c751d517ffc0b201c813034",
+      "size": 49499
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1034,
+        "process_name": "syn-bac-0181.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 1.982,
+            "arguments": {}
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 3.967,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 4.272,
+            "arguments": {}
+          },
+          {
+            "api": "GetTickCount",
+            "category": "system",
+            "timestamp": 6.123,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 7.044,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryExW",
+            "category": "system",
+            "timestamp": 8.788,
+            "arguments": {}
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 9.52,
+            "arguments": {
+              "CommandLine": "cmd.exe /c whoami"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 10.762,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\portalagent"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 11.087,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\cloud\\state_6.dat"
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 11.164,
+            "arguments": {
+              "HostName": "relay-2.alpha.test",
+              "IpAddress": "203.0.113.86",
+              "Port": 443
+            }
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 11.68,
+            "arguments": {
+              "HostName": "c2-3.sync-portal.example",
+              "IpAddress": "192.0.2.23",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WSAStartup",
+            "category": "network",
+            "timestamp": 13.249,
+            "arguments": {
+              "HostName": "relay-4.cloud.test",
+              "IpAddress": "198.51.100.92",
+              "Port": 443
+            }
+          },
+          {
+            "api": "socket",
+            "category": "network",
+            "timestamp": 14.644,
+            "arguments": {
+              "HostName": "c2-5.sync-backup.example",
+              "IpAddress": "203.0.113.202",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 15.983,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 17.356,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 18.999,
+            "arguments": {}
+          },
+          {
+            "api": "SetFileAttributesW",
+            "category": "file",
+            "timestamp": 19.7,
+            "arguments": {
+              "FileName": "C:\\Users\\erin\\AppData\\Roaming\\beta\\config.ini"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 20.267,
+            "arguments": {
+              "CommandLine": "cmd.exe /c ipconfig /all"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 21.345,
+            "arguments": {
+              "FileName": "C:\\Users\\bob\\AppData\\Roaming\\portal\\config.ini"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 22.716,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\mail\\state_4.dat"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 23.228,
+            "arguments": {
+              "CommandLine": "cmd.exe /c whoami"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 23.616,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\cloud\\state_6.dat"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 25.391,
+            "arguments": {
+              "CommandLine": "cmd.exe /c whoami"
+            }
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 26.211,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 27.004,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 27.124,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 27.503,
+            "arguments": {}
+          },
+          {
+            "api": "closesocket",
+            "category": "network",
+            "timestamp": 28.312,
+            "arguments": {
+              "HostName": "relay-4.cloud.test",
+              "IpAddress": "192.0.2.136",
+              "Port": 443
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 28.921,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\alpha_agent"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 30.738,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\portalagent"
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 31.64,
+            "arguments": {
+              "HostName": "c2-7.sync-beta.example",
+              "IpAddress": "203.0.113.86",
+              "Port": 443
+            }
+          },
+          {
+            "api": "DnsQuery_W",
+            "category": "network",
+            "timestamp": 32.475,
+            "arguments": {
+              "HostName": "relay-8.beta.test",
+              "IpAddress": "192.0.2.23",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WSAStartup",
+            "category": "network",
+            "timestamp": 33.0,
+            "arguments": {
+              "HostName": "c2-1.sync-beta.example",
+              "IpAddress": "198.51.100.92",
+              "Port": 443
+            }
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 34.412,
+            "arguments": {
+              "HostName": "relay-2.alpha.test",
+              "IpAddress": "203.0.113.202",
+              "Port": 443
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 35.014,
+            "arguments": {
+              "HostName": "c2-3.sync-portal.example",
+              "IpAddress": "192.0.2.136",
+              "Port": 443
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 36.028,
+            "arguments": {
+              "HostName": "relay-4.cloud.test",
+              "IpAddress": "192.0.2.109",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpConnect",
+            "category": "network",
+            "timestamp": 36.153,
+            "arguments": {
+              "HostName": "c2-5.sync-backup.example",
+              "IpAddress": "198.51.100.49",
+              "Port": 443
+            }
+          },
+          {
+            "api": "send",
+            "category": "network",
+            "timestamp": 37.909,
+            "arguments": {
+              "HostName": "relay-6.beta.test",
+              "IpAddress": "203.0.113.86",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 39.406,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 40.038,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\files\\agent_1.exe"
+            }
+          },
+          {
+            "api": "ShellExecuteW",
+            "category": "process",
+            "timestamp": 40.777,
+            "arguments": {
+              "CommandLine": "cmd.exe /c whoami"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 42.347,
+            "arguments": {
+              "FileName": "C:\\Windows\\Temp\\update_3.log"
+            }
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 43.239,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 44.238,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 45.323,
+            "arguments": {}
+          },
+          {
+            "api": "GetUserNameW",
+            "category": "system",
+            "timestamp": 46.773,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 48.218,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 49.389,
+            "arguments": {}
+          },
+          {
+            "api": "InternetCloseHandle",
+            "category": "system",
+            "timestamp": 50.46,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 51.724,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 53.113,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 55.086,
+            "arguments": {}
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 55.208,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\files\\agent_1.exe"
+            }
+          },
+          {
+            "api": "RegCreateKeyExW",
+            "category": "registry",
+            "timestamp": 56.07,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\portalagent"
+            }
+          },
+          {
+            "api": "WSAStartup",
+            "category": "network",
+            "timestamp": 57.192,
+            "arguments": {
+              "HostName": "c2-7.sync-beta.example",
+              "IpAddress": "203.0.113.202",
+              "Port": 443
+            }
+          },
+          {
+            "api": "gethostbyname",
+            "category": "network",
+            "timestamp": 58.551,
+            "arguments": {
+              "HostName": "relay-8.beta.test",
+              "IpAddress": "192.0.2.136",
+              "Port": 443
+            }
+          },
+          {
+            "api": "connect",
+            "category": "network",
+            "timestamp": 59.01,
+            "arguments": {
+              "HostName": "c2-1.sync-beta.example",
+              "IpAddress": "192.0.2.109",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 60.264,
+            "arguments": {}
+          },
+          {
+            "api": "WinHttpReadData",
+            "category": "network",
+            "timestamp": 62.151,
+            "arguments": {
+              "HostName": "c2-3.sync-portal.example",
+              "IpAddress": "203.0.113.86",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinHttpReceiveResponse",
+            "category": "system",
+            "timestamp": 62.294,
+            "arguments": {}
+          },
+          {
+            "api": "PeekNamedPipe",
+            "category": "system",
+            "timestamp": 63.974,
+            "arguments": {}
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 64.217,
+            "arguments": {
+              "CommandLine": "cmd.exe /c ipconfig /all"
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 64.573,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 65.377,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 65.703,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 66.172,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 67.775,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 69.345,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 71.343,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\ProgramData\\files\\agent_1.exe",
+        "C:\\Users\\carol\\AppData\\Roaming\\portal\\cache_2.bin",
+        "C:\\Windows\\Temp\\update_3.log",
+        "C:\\Users\\erin\\AppData\\Roaming\\beta\\config.ini",
+        "C:\\ProgramData\\portal\\state_2.dat",
+        "C:\\Users\\bob\\AppData\\Roaming\\portal\\config.ini",
+        "C:\\ProgramData\\mail\\state_4.dat",
+        "C:\\Users\\carol\\AppData\\Roaming\\beta\\config.ini",
+        "C:\\ProgramData\\cloud\\state_6.dat",
+        "C:\\Users\\carol\\AppData\\Roaming\\sync\\config.ini",
+        "C:\\ProgramData\\files\\state_8.dat",
+        "C:\\Users\\erin\\AppData\\Roaming\\auth\\config.ini",
+        "C:\\ProgramData\\sync\\state_10.dat"
+      ],
+      "keys": [
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\alpha_agent",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\portalagent"
+      ],
+      "mutexes": [
+        "Global\\backdoor_34"
+      ],
+      "executed_commands": [
+        "cmd.exe /c whoami",
+        "cmd.exe /c ipconfig /all"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "c2-1.sync-beta.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      },
+      {
+        "request": "relay-2.alpha.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      },
+      {
+        "request": "c2-3.sync-portal.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      },
+      {
+        "request": "relay-4.cloud.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      },
+      {
+        "request": "c2-5.sync-backup.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      },
+      {
+        "request": "relay-6.beta.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      },
+      {
+        "request": "c2-7.sync-beta.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      },
+      {
+        "request": "relay-8.beta.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.109"
+          },
+          {
+            "data": "198.51.100.49"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "c2-1.sync-beta.example",
+        "uri": "https://c2-1.sync-beta.example/download",
+        "method": "GET"
+      },
+      {
+        "host": "relay-2.alpha.test",
+        "uri": "https://relay-2.alpha.test/img",
+        "method": "GET"
+      },
+      {
+        "host": "c2-3.sync-portal.example",
+        "uri": "https://c2-3.sync-portal.example/update",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.109",
+      "198.51.100.49",
+      "203.0.113.86",
+      "192.0.2.23",
+      "198.51.100.92",
+      "203.0.113.202",
+      "192.0.2.136"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.109:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "backdoor",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}

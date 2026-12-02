@@ -1,0 +1,676 @@
+{
+  "info": {
+    "id": 30,
+    "score": 8.99,
+    "malscore": 8.99,
+    "duration": 148,
+    "machine": {
+      "name": "win10-sandbox",
+      "label": "synthetic"
+    }
+  },
+  "target": {
+    "file": {
+      "name": "syn-tro-0140.exe",
+      "sha256": "083369d44377e110bc73a86f235ebab0dc6f7a3797afc8a4634a18f0a655df7e",
+      "size": 1488989
+    }
+  },
+  "behavior": {
+    "processes": [
+      {
+        "process_id": 1030,
+        "process_name": "syn-tro-0140.exe",
+        "first_seen": 0.1,
+        "calls": [
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 1.619,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 3.517,
+            "arguments": {}
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 4.298,
+            "arguments": {}
+          },
+          {
+            "api": "NtClose",
+            "category": "system",
+            "timestamp": 4.769,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 6.379,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\auth_5"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 7.754,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\AppData\\Local\\Temp\\install_6.dat"
+            }
+          },
+          {
+            "api": "WriteFile",
+            "category": "file",
+            "timestamp": 9.289,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\beta\\svc_7.dll"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 10.945,
+            "arguments": {
+              "FileName": "C:\\Users\\hr\\AppData\\Roaming\\update\\updater_8.exe"
+            }
+          },
+          {
+            "api": "DeleteFileW",
+            "category": "file",
+            "timestamp": 12.884,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Local\\Temp\\install_9.dat"
+            }
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 13.164,
+            "arguments": {}
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 14.304,
+            "arguments": {
+              "CommandLine": "powershell.exe -NoP -Enc KvbTNMvnQ7yTN8jEZfS6MCJd",
+              "ProcessName": "lsass.exe"
+            }
+          },
+          {
+            "api": "NtMapViewOfSection",
+            "category": "process",
+            "timestamp": 16.2,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe"
+            }
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 16.49,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 18.22,
+            "arguments": {
+              "HostName": "dl-2.backup.test",
+              "IpAddress": "198.51.100.176",
+              "Port": 443
+            }
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 20.031,
+            "arguments": {
+              "CommandLine": "powershell.exe -NoP -Enc KvbTNMvnQ7yTN8jEZfS6MCJd"
+            }
+          },
+          {
+            "api": "GetProcAddress",
+            "category": "system",
+            "timestamp": 21.311,
+            "arguments": {}
+          },
+          {
+            "api": "LoadLibraryW",
+            "category": "system",
+            "timestamp": 21.658,
+            "arguments": {}
+          },
+          {
+            "api": "InternetReadFile",
+            "category": "network",
+            "timestamp": 22.074,
+            "arguments": {
+              "HostName": "dl-2.backup.test",
+              "IpAddress": "203.0.113.119",
+              "Port": 443
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 22.559,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 22.717,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 24.366,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\mail_1"
+            }
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 25.423,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\alphasvc"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 25.746,
+            "arguments": {}
+          },
+          {
+            "api": "RegCloseKey",
+            "category": "registry",
+            "timestamp": 26.406,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\files\\install_4"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 27.925,
+            "arguments": {
+              "FileName": "C:\\Users\\alice\\AppData\\Local\\Temp\\install_9.dat"
+            }
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 29.37,
+            "arguments": {
+              "CommandLine": "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 31.156,
+            "arguments": {
+              "RegKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\alphasvc"
+            }
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 31.661,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe"
+            }
+          },
+          {
+            "api": "CopyFileW",
+            "category": "file",
+            "timestamp": 33.463,
+            "arguments": {
+              "FileName": "C:\\Windows\\System32\\drivers\\etc\\hosts.3"
+            }
+          },
+          {
+            "api": "CreateServiceW",
+            "category": "process",
+            "timestamp": 34.141,
+            "arguments": {
+              "CommandLine": "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll"
+            }
+          },
+          {
+            "api": "WriteProcessMemory",
+            "category": "process",
+            "timestamp": 34.326,
+            "arguments": {
+              "CommandLine": "powershell.exe -NoP -Enc KvbTNMvnQ7yTN8jEZfS6MCJd",
+              "ProcessName": "lsass.exe"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 35.796,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "CreateRemoteThread",
+            "category": "process",
+            "timestamp": 36.711,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+              "ProcessName": "lsass.exe"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 37.809,
+            "arguments": {
+              "CommandLine": "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "LoadLibraryW",
+            "category": "system",
+            "timestamp": 39.779,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 40.459,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe"
+            }
+          },
+          {
+            "api": "HttpSendRequestW",
+            "category": "network",
+            "timestamp": 41.724,
+            "arguments": {
+              "HostName": "cdn-1.portal.example",
+              "IpAddress": "192.0.2.238",
+              "Port": 80
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 42.998,
+            "arguments": {
+              "CommandLine": "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 43.401,
+            "arguments": {
+              "CommandLine": "powershell.exe -NoP -Enc KvbTNMvnQ7yTN8jEZfS6MCJd"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 44.621,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe"
+            }
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 46.031,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 46.202,
+            "arguments": {
+              "CommandLine": "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll"
+            }
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 48.081,
+            "arguments": {}
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 49.974,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 51.766,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 53.12,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 54.77,
+            "arguments": {}
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 55.404,
+            "arguments": {}
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 57.109,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\files\\install_4"
+            }
+          },
+          {
+            "api": "RegSetValueExW",
+            "category": "registry",
+            "timestamp": 58.507,
+            "arguments": {
+              "RegKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\auth_5"
+            }
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 59.776,
+            "arguments": {
+              "FileName": "C:\\Users\\public\\AppData\\Local\\Temp\\install_3.dat"
+            }
+          },
+          {
+            "api": "VirtualAllocEx",
+            "category": "process",
+            "timestamp": 60.362,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe",
+              "ProcessName": "svchost.exe"
+            }
+          },
+          {
+            "api": "SetWindowsHookExW",
+            "category": "process",
+            "timestamp": 61.263,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 62.354,
+            "arguments": {
+              "CommandLine": "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll"
+            }
+          },
+          {
+            "api": "OpenProcess",
+            "category": "process",
+            "timestamp": 63.88,
+            "arguments": {
+              "CommandLine": "powershell.exe -NoP -Enc KvbTNMvnQ7yTN8jEZfS6MCJd"
+            }
+          },
+          {
+            "api": "VirtualProtectEx",
+            "category": "system",
+            "timestamp": 65.023,
+            "arguments": {}
+          },
+          {
+            "api": "WinExec",
+            "category": "process",
+            "timestamp": 66.223,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CreateProcessW",
+            "category": "process",
+            "timestamp": 66.636,
+            "arguments": {
+              "CommandLine": "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll"
+            }
+          },
+          {
+            "api": "URLDownloadToFileW",
+            "category": "network",
+            "timestamp": 66.832,
+            "arguments": {
+              "HostName": "cdn-3.alpha.example",
+              "IpAddress": "198.51.100.176",
+              "Port": 80
+            }
+          },
+          {
+            "api": "InternetOpenW",
+            "category": "network",
+            "timestamp": 67.462,
+            "arguments": {
+              "HostName": "dl-4.mail.test",
+              "IpAddress": "203.0.113.119",
+              "Port": 443
+            }
+          },
+          {
+            "api": "GetSystemInfo",
+            "category": "system",
+            "timestamp": 69.201,
+            "arguments": {}
+          },
+          {
+            "api": "CreateToolhelp32Snapshot",
+            "category": "system",
+            "timestamp": 70.727,
+            "arguments": {}
+          },
+          {
+            "api": "GetComputerNameW",
+            "category": "system",
+            "timestamp": 71.387,
+            "arguments": {}
+          },
+          {
+            "api": "Process32FirstW",
+            "category": "process",
+            "timestamp": 72.136,
+            "arguments": {
+              "CommandLine": "cmd.exe /c start /min files.exe"
+            }
+          },
+          {
+            "api": "Process32NextW",
+            "category": "process",
+            "timestamp": 72.815,
+            "arguments": {
+              "CommandLine": "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 74.328,
+            "arguments": {}
+          },
+          {
+            "api": "Sleep",
+            "category": "system",
+            "timestamp": 75.903,
+            "arguments": {}
+          },
+          {
+            "api": "CreateFileW",
+            "category": "file",
+            "timestamp": 75.989,
+            "arguments": {
+              "FileName": "C:\\ProgramData\\cloud\\svc_4.dll"
+            }
+          },
+          {
+            "api": "CloseHandle",
+            "category": "system",
+            "timestamp": 76.327,
+            "arguments": {}
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "files": [
+        "C:\\ProgramData\\files\\svc_1.dll",
+        "C:\\Users\\carol\\AppData\\Roaming\\backup\\updater_2.exe",
+        "C:\\Users\\public\\AppData\\Local\\Temp\\install_3.dat",
+        "C:\\ProgramData\\cloud\\svc_4.dll",
+        "C:\\Users\\carol\\AppData\\Roaming\\portal\\updater_5.exe",
+        "C:\\Users\\public\\AppData\\Local\\Temp\\install_6.dat",
+        "C:\\ProgramData\\beta\\svc_7.dll",
+        "C:\\Users\\hr\\AppData\\Roaming\\update\\updater_8.exe",
+        "C:\\Users\\alice\\AppData\\Local\\Temp\\install_9.dat",
+        "C:\\ProgramData\\backup\\svc_10.dll",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts",
+        "C:\\Users\\bob\\AppData\\Roaming\\auth\\config_2.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.3",
+        "C:\\Users\\alice\\AppData\\Roaming\\cloud\\config_4.json",
+        "C:\\Windows\\System32\\drivers\\etc\\hosts.5"
+      ],
+      "keys": [
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\mail_1",
+        "HKLM\\SYSTEM\\CurrentControlSet\\Services\\alphasvc",
+        "HKLM\\SOFTWARE\\Classes\\CLSID\\{guid}\\InprocServer32",
+        "HKCU\\Software\\files\\install_4",
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\auth_5"
+      ],
+      "mutexes": [
+        "Global\\trojan_30"
+      ],
+      "executed_commands": [
+        "rundll32.exe C:\\ProgramData\\backup\\svc_1.dll,Start",
+        "regsvr32.exe /s C:\\ProgramData\\alpha\\svc_2.dll",
+        "powershell.exe -NoP -Enc KvbTNMvnQ7yTN8jEZfS6MCJd",
+        "cmd.exe /c start /min files.exe"
+      ]
+    }
+  },
+  "network": {
+    "dns": [
+      {
+        "request": "cdn-1.portal.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.238"
+          },
+          {
+            "data": "198.51.100.176"
+          }
+        ]
+      },
+      {
+        "request": "dl-2.backup.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.238"
+          },
+          {
+            "data": "198.51.100.176"
+          }
+        ]
+      },
+      {
+        "request": "cdn-3.alpha.example",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.238"
+          },
+          {
+            "data": "198.51.100.176"
+          }
+        ]
+      },
+      {
+        "request": "dl-4.mail.test",
+        "type": "A",
+        "answers": [
+          {
+            "data": "192.0.2.238"
+          },
+          {
+            "data": "198.51.100.176"
+          }
+        ]
+      }
+    ],
+    "http": [
+      {
+        "host": "cdn-1.portal.example",
+        "uri": "https://cdn-1.portal.example/gate",
+        "method": "GET"
+      },
+      {
+        "host": "dl-2.backup.test",
+        "uri": "https://dl-2.backup.test/api",
+        "method": "GET"
+      },
+      {
+        "host": "cdn-3.alpha.example",
+        "uri": "https://cdn-3.alpha.example/report",
+        "method": "GET"
+      }
+    ],
+    "hosts": [
+      "192.0.2.238",
+      "198.51.100.176",
+      "203.0.113.119"
+    ],
+    "tcp": [
+      {
+        "dst": "192.0.2.238:80",
+        "dport": 80
+      },
+      {
+        "dst": "198.51.100.176:443",
+        "dport": 443
+      }
+    ]
+  },
+  "metadata": {
+    "synthetic": true,
+    "family": "trojan",
+    "disclaimer": "SYNTHETIC DATA - NOT REAL MALWARE. Generated for a university ML demo. No executable content is produced or executed."
+  }
+}
