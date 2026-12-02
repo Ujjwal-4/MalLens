@@ -23,34 +23,28 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 
-# 2. Generate the synthetic demo dataset (safe, no malware)
+# 2. Launch the pre-trained Streamlit demo right away (model & demo reports are included)
+streamlit run app/streamlit_app.py
+```
+
+### Re-running the full ML pipeline from scratch
+
+```powershell
+# A. Synthetic-only pipeline
 python -m src.generate_synthetic
+python -m src.data --input data/raw/synthetic/api_sequences.csv --strict
 
-# Optional: combine synthetic + real MalBehavD-V1 + Mal-API-2019 traces
+# B. OR Hybrid real + synthetic pipeline (auto-downloads MalBehavD-V1 & Mal-API-2019)
+python -m src.generate_synthetic
 python -m src.prepare_hybrid_dataset
-
-# 3. Normalise into the canonical JSONL dataset + manifest
 python -m src.data --input data/raw/hybrid_dataset.csv --strict
 
-# 4. EDA: figures, tables and reports/eda_summary.md
+# C. Continue with EDA, features, training, evaluation, explainability & tests
 python -m src.eda
-
-# 5. Phase 2: deduplicate, split, extract features, compute class weights
 python -m src.features
-
-# 6. Phase 3: train RF, XGBoost, SVM, Logistic Regression (5-fold CV)
 python -m src.train
-
-# 7. Phase 4: held-out test evaluation, plots, and error analysis
 python -m src.evaluate
-
-# 8. Phase 5: SHAP global/local explainability + plain-English summaries
 python -m src.explain
-
-# 9. Phase 6: launch interactive Streamlit SOC triage demo
-streamlit run app/streamlit_app.py
-
-# 10. Full test suite (Phases 1-6)
 python -m pytest -q
 ```
 

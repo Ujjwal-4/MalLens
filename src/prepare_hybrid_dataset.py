@@ -16,6 +16,8 @@ Run with:
 from __future__ import annotations
 
 import csv
+import urllib.request
+import zipfile
 from pathlib import Path
 
 import pandas as pd
@@ -25,6 +27,31 @@ from src.api_semantics import API_TAGS
 from src.utils import get_logger, set_global_seed
 
 LOGGER = get_logger("src.prepare_hybrid_dataset")
+
+MALBEHAVD_URL = "https://raw.githubusercontent.com/mpasco/MalbehavD-V1/main/MalBehavD-V1-dataset.csv"
+MAL_API_2019_LABELS_URL = "https://raw.githubusercontent.com/ocatak/malware_api_class/master/labels.csv"
+MAL_API_2019_ZIP_URL = "https://raw.githubusercontent.com/ocatak/malware_api_class/master/mal-api-2019.zip"
+
+
+def _ensure_real_datasets() -> None:
+    """Download MalBehavD-V1 and Mal-API-2019 into data/raw/ if missing."""
+    malbehavd_path = config.RAW_DIR / "MalBehavD-V1-dataset.csv"
+    if not malbehavd_path.exists():
+        malbehavd_path.parent.mkdir(parents=True, exist_ok=True)
+        LOGGER.info("Downloading MalBehavD-V1 dataset from GitHub ...")
+        urllib.request.urlretrieve(MALBEHAVD_URL, malbehavd_path)
+
+    mal_api_dir = config.RAW_DIR / "mal_api_2019"
+    labels_path = mal_api_dir / "labels.csv"
+    seqs_path = mal_api_dir / "all_analysis_data.txt"
+    if not labels_path.exists() or not seqs_path.exists():
+        mal_api_dir.mkdir(parents=True, exist_ok=True)
+        LOGGER.info("Downloading Mal-API-2019 dataset from GitHub (~12 MB) ...")
+        urllib.request.urlretrieve(MAL_API_2019_LABELS_URL, labels_path)
+        zip_path = mal_api_dir / "mal-api-2019.zip"
+        urllib.request.urlretrieve(MAL_API_2019_ZIP_URL, zip_path)
+        with zipfile.ZipFile(zip_path, "r") as zf:
+            zf.extractall(mal_api_dir)
 
 MAL_API_2019_MAP: dict[str, str] = {
     "Trojan": "trojan",
@@ -49,6 +76,7 @@ def build_canonical_api_map(malbehavd_df: pd.DataFrame) -> dict[str, str]:
 def main() -> int:
     """Create ``data/raw/hybrid_dataset.csv``."""
     set_global_seed(config.RANDOM_SEED)
+    _ensure_real_datasets()
 
     demo_path = config.RAW_DIR / "real_demo_samples.csv"
     excluded_prefixes: set[str] = set()
